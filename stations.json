@@ -1,0 +1,8102 @@
+[
+  {
+    "id": "0y2w3",
+    "lat": 44.794,
+    "lon": -87.313,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Sturgeon Bay CG Station, WI"
+  },
+  {
+    "id": "13001",
+    "lat": 12.0,
+    "lon": -23.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "NE Extension"
+  },
+  {
+    "id": "13002",
+    "lat": 21.0,
+    "lon": -23.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "NE Extension"
+  },
+  {
+    "id": "13008",
+    "lat": 15.0,
+    "lon": -38.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Reggae"
+  },
+  {
+    "id": "13009",
+    "lat": 8.0,
+    "lon": -38.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lambada"
+  },
+  {
+    "id": "14041",
+    "lat": -8.0,
+    "lon": 55.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "14047",
+    "lat": -4.0,
+    "lon": 57.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "14048",
+    "lat": -8.0,
+    "lon": 65.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "14049",
+    "lat": -12.0,
+    "lon": 65.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "15001",
+    "lat": -10.0,
+    "lon": -10.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Gavotte"
+  },
+  {
+    "id": "15002",
+    "lat": 0.0,
+    "lon": -10.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Java"
+  },
+  {
+    "id": "15006",
+    "lat": -6.0,
+    "lon": -10.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Valse"
+  },
+  {
+    "id": "15008",
+    "lat": -20.0,
+    "lon": -10.0,
+    "type": "other",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "15009",
+    "lat": 0.0,
+    "lon": -3.051,
+    "type": "other",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "18ci3",
+    "lat": 41.73,
+    "lon": -86.91,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Michigan City CG Station, IN"
+  },
+  {
+    "id": "20cm4",
+    "lat": 42.09,
+    "lon": -86.49,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "St. Joseph CG Station, MI"
+  },
+  {
+    "id": "21413",
+    "lat": 30.487,
+    "lon": 152.124,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST TOKYO - 700NM ESE of Tokyo, JP"
+  },
+  {
+    "id": "21414",
+    "lat": 48.97,
+    "lon": 178.165,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": " AMCHITKA - 170 NM South of Amchitka, AK"
+  },
+  {
+    "id": "21415",
+    "lat": 50.12,
+    "lon": 171.867,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "ATTU - 175 NM South of Attu, AK"
+  },
+  {
+    "id": "21416",
+    "lat": 48.126,
+    "lon": 163.355,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "KAMCHATKA PENINSULA - 240NM SE of Kamchatka Peninsula, RU "
+  },
+  {
+    "id": "21418",
+    "lat": 38.73,
+    "lon": 148.8,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NORTHEAST TOKYO - 450 NM NE of Tokyo, JP"
+  },
+  {
+    "id": "21419",
+    "lat": 44.401,
+    "lon": 155.653,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "KURIL ISLANDS - 209NM SE of Kuril Is. "
+  },
+  {
+    "id": "21420",
+    "lat": 28.98,
+    "lon": 134.973,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST MIYAZAKI - 260NM Southeast of Miyazaki"
+  },
+  {
+    "id": "22101",
+    "lat": 37.23,
+    "lon": 126.02,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22102",
+    "lat": 34.8,
+    "lon": 125.77,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22103",
+    "lat": 34.0,
+    "lon": 127.5,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22104",
+    "lat": 34.77,
+    "lon": 128.9,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22105",
+    "lat": 37.53,
+    "lon": 130.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22106",
+    "lat": 36.35,
+    "lon": 129.78,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22107",
+    "lat": 33.08,
+    "lon": 126.03,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "22108",
+    "lat": 36.25,
+    "lon": 125.75,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23001",
+    "lat": 0.0,
+    "lon": 81.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23003",
+    "lat": -2.0,
+    "lon": 81.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23004",
+    "lat": 0.0,
+    "lon": 90.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23006",
+    "lat": 4.0,
+    "lon": 90.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23007",
+    "lat": 8.0,
+    "lon": 90.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23008",
+    "lat": 12.0,
+    "lon": 90.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23009",
+    "lat": 15.0,
+    "lon": 90.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23010",
+    "lat": -4.0,
+    "lon": 81.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23011",
+    "lat": 15.0,
+    "lon": 65.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23012",
+    "lat": 8.0,
+    "lon": 67.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23013",
+    "lat": 4.0,
+    "lon": 67.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23014",
+    "lat": 2.0,
+    "lon": 67.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23015",
+    "lat": 0.0,
+    "lon": 67.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23016",
+    "lat": -2.0,
+    "lon": 67.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23019",
+    "lat": -4.0,
+    "lon": 65.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "23217",
+    "lat": 3.798,
+    "lon": 91.701,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Bay of Bengal IN3"
+  },
+  {
+    "id": "23218",
+    "lat": 10.165,
+    "lon": 88.5,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Bay of Bengal IN4"
+  },
+  {
+    "id": "23219",
+    "lat": 13.472,
+    "lon": 88.998,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Bay of Bengal"
+  },
+  {
+    "id": "23223",
+    "lat": 17.333,
+    "lon": 89.483,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Bay of Bengal"
+  },
+  {
+    "id": "23226",
+    "lat": 20.2,
+    "lon": 67.333,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Arabian Sea"
+  },
+  {
+    "id": "23227",
+    "lat": 6.265,
+    "lon": 88.653,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Bay of Bengal"
+  },
+  {
+    "id": "23228",
+    "lat": 20.764,
+    "lon": 65.284,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Arabian Sea"
+  },
+  {
+    "id": "23401",
+    "lat": 8.86,
+    "lon": 88.55,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "BAY OF BENGAL - 600 NM WNW of Phuket, Thailand"
+  },
+  {
+    "id": "23461",
+    "lat": 9.534,
+    "lon": 95.669,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "ANDAMAN SEA - 180 NM NW of Phuket, Thailand"
+  },
+  {
+    "id": "31001",
+    "lat": 0.0,
+    "lon": -35.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Samba"
+  },
+  {
+    "id": "31002",
+    "lat": 4.0,
+    "lon": -38.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Frevo"
+  },
+  {
+    "id": "31003",
+    "lat": -8.0,
+    "lon": -30.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Para?ba"
+  },
+  {
+    "id": "31004",
+    "lat": -14.0,
+    "lon": -32.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Salvador"
+  },
+  {
+    "id": "31005",
+    "lat": -19.0,
+    "lon": -34.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Espirito Santo"
+  },
+  {
+    "id": "31006",
+    "lat": 4.0,
+    "lon": -23.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "NE Extension"
+  },
+  {
+    "id": "31007",
+    "lat": 0.0,
+    "lon": -23.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Jazz"
+  },
+  {
+    "id": "3202520",
+    "lat": -4.148,
+    "lon": -89.008,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "San Cristobal - Galapagos (B1-S)"
+  },
+  {
+    "id": "3202521",
+    "lat": -0.525,
+    "lon": -81.386,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Isabela - Galapagos (B2-W)"
+  },
+  {
+    "id": "32068",
+    "lat": -0.891,
+    "lon": -81.637,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Manta - 58 NM West of Manta, Ecuador"
+  },
+  {
+    "id": "32069",
+    "lat": 0.278,
+    "lon": -81.185,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Esmeraldas - 71 NM West of Pedernales, Ecuador "
+  },
+  {
+    "id": "32303",
+    "lat": 5.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5N 95W"
+  },
+  {
+    "id": "32304",
+    "lat": -5.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5S 95W"
+  },
+  {
+    "id": "32305",
+    "lat": -8.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8S 95W"
+  },
+  {
+    "id": "32315",
+    "lat": 5.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5N 110W"
+  },
+  {
+    "id": "32316",
+    "lat": 2.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 110W"
+  },
+  {
+    "id": "32317",
+    "lat": -2.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 110W"
+  },
+  {
+    "id": "32318",
+    "lat": -5.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5S 110W"
+  },
+  {
+    "id": "32319",
+    "lat": -8.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8S 110W"
+  },
+  {
+    "id": "32320",
+    "lat": 2.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 95W"
+  },
+  {
+    "id": "32321",
+    "lat": 0.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 95W"
+  },
+  {
+    "id": "32322",
+    "lat": -2.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 95W"
+  },
+  {
+    "id": "32323",
+    "lat": 0.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 110W"
+  },
+  {
+    "id": "32401",
+    "lat": -20.442,
+    "lon": -73.422,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "180 NM West of Iquique, Chile"
+  },
+  {
+    "id": "32402",
+    "lat": -26.743,
+    "lon": -73.983,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "180 NM West of Caldera, Chile"
+  },
+  {
+    "id": "32403",
+    "lat": -23.163,
+    "lon": -72.037,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "91NM West of Antofagasta, Chile"
+  },
+  {
+    "id": "32404",
+    "lat": -32.13,
+    "lon": -73.797,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "120 NM NW of Valparaiso"
+  },
+  {
+    "id": "32411",
+    "lat": 4.979,
+    "lon": -90.793,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "WEST PANAMA - 710 NM WSW of Panama City, Panama"
+  },
+  {
+    "id": "32413",
+    "lat": -7.432,
+    "lon": -93.464,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTHWEST LIMA - 1000 NM WNW of Lima, Peru"
+  },
+  {
+    "id": "32489",
+    "lat": 2.998,
+    "lon": -79.101,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Colombia 121NM SW of Buenaventura, Colombia"
+  },
+  {
+    "id": "32st0",
+    "lat": -22.0,
+    "lon": -85.0,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Stratus"
+  },
+  {
+    "id": "34420",
+    "lat": -35.758,
+    "lon": -75.243,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "119NM NW of Concepcion, Chile"
+  },
+  {
+    "id": "41024",
+    "lat": 33.837,
+    "lon": -78.477,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Sunset Nearshore, NC (SUN2)"
+  },
+  {
+    "id": "41026",
+    "lat": 12.0,
+    "lon": -38.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Forro"
+  },
+  {
+    "id": "41029",
+    "lat": 32.803,
+    "lon": -79.624,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Capers Nearshore, SC (CAP2)"
+  },
+  {
+    "id": "41033",
+    "lat": 32.279,
+    "lon": -80.406,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Fripp Nearshore, SC (FRP2)"
+  },
+  {
+    "id": "41037",
+    "lat": 33.988,
+    "lon": -77.362,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Wrightsville Beach Offshore, NC (ILM3)"
+  },
+  {
+    "id": "41038",
+    "lat": 34.141,
+    "lon": -77.715,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Wrightsville Beach Nearshore, NC (ILM2)"
+  },
+  {
+    "id": "41052",
+    "lat": 18.249,
+    "lon": -64.763,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "South of St. John, VI"
+  },
+  {
+    "id": "41053",
+    "lat": 18.474,
+    "lon": -66.099,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "San Juan, PR"
+  },
+  {
+    "id": "41056",
+    "lat": 18.261,
+    "lon": -65.464,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Vieques Island, PR"
+  },
+  {
+    "id": "41058",
+    "lat": 18.476,
+    "lon": -65.157,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "North of St. Thomas, VI"
+  },
+  {
+    "id": "41064",
+    "lat": 34.207,
+    "lon": -76.949,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Onslow Bay Outer, NC (LEJ3)"
+  },
+  {
+    "id": "41065",
+    "lat": 32.802,
+    "lon": -79.619,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Capers Nearshore Waves (CAP2WAVE)"
+  },
+  {
+    "id": "41066",
+    "lat": 32.536,
+    "lon": -79.656,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "CHR60"
+  },
+  {
+    "id": "41067",
+    "lat": 32.276,
+    "lon": -80.406,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "FRP2WAVE"
+  },
+  {
+    "id": "41068",
+    "lat": 27.593,
+    "lon": -80.189,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Fort Pierce, FL (FTP)"
+  },
+  {
+    "id": "41069",
+    "lat": 29.289,
+    "lon": -80.803,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Ponce de Leon Inlet, FL (PNC)"
+  },
+  {
+    "id": "41070",
+    "lat": 29.289,
+    "lon": -80.803,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Ponce de Leon Inlet Waves (PNCWAVE)"
+  },
+  {
+    "id": "41076",
+    "lat": 32.536,
+    "lon": -79.659,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "CHR60WAVE"
+  },
+  {
+    "id": "41082",
+    "lat": 35.95,
+    "lon": -75.125,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "OOI Pioneer - Mid-Atlantic Bight Central Surface Mooring"
+  },
+  {
+    "id": "41083",
+    "lat": 35.725,
+    "lon": -74.853,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "OOI Pioneer - Mid-Atlantic Bight Southern Surface Mooring"
+  },
+  {
+    "id": "41108",
+    "lat": 33.721,
+    "lon": -78.016,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Wilmington Harbor, NC - (200)"
+  },
+  {
+    "id": "41110",
+    "lat": 34.142,
+    "lon": -77.715,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Masonboro Inlet, ILM2, NC (150)"
+  },
+  {
+    "id": "41112",
+    "lat": 30.709,
+    "lon": -81.292,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Offshore Fernandina Beach, FL (132)"
+  },
+  {
+    "id": "41113",
+    "lat": 28.4,
+    "lon": -80.533,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Cape Canaveral Nearshore, FL (143)"
+  },
+  {
+    "id": "41114",
+    "lat": 27.552,
+    "lon": -80.216,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Fort Pierce, FL (134)"
+  },
+  {
+    "id": "41115",
+    "lat": 18.376,
+    "lon": -67.28,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Rincon, Puerto Rico (181)"
+  },
+  {
+    "id": "41117",
+    "lat": 29.999,
+    "lon": -81.079,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "St. Augustine, FL (194)"
+  },
+  {
+    "id": "41120",
+    "lat": 35.258,
+    "lon": -75.285,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Cape Hatteras East, NC (250)"
+  },
+  {
+    "id": "41121",
+    "lat": 18.49,
+    "lon": -66.701,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Arecibo, Puerto Rico (249)"
+  },
+  {
+    "id": "41122",
+    "lat": 26.001,
+    "lon": -80.096,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Hollywood Beach, FL (265)"
+  },
+  {
+    "id": "41139",
+    "lat": 20.0,
+    "lon": -38.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "41159",
+    "lat": 34.211,
+    "lon": -76.944,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Onslow Bay Outer, NC (217)"
+  },
+  {
+    "id": "41300",
+    "lat": 15.85,
+    "lon": -57.467,
+    "type": "other",
+    "met": false,
+    "dart": false,
+    "name": "West Indies"
+  },
+  {
+    "id": "41420",
+    "lat": 23.433,
+    "lon": -67.386,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTH SANTO DOMINGO - 328NM NNE of Santo Domingo, DO"
+  },
+  {
+    "id": "41421",
+    "lat": 23.407,
+    "lon": -63.888,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NORTH ST THOMAS - 300 NM North of St Thomas, Virgin Is"
+  },
+  {
+    "id": "41425",
+    "lat": 28.639,
+    "lon": -65.774,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHWEST BERMUDA - 200 NM SSW of Hamilton, Bermuda"
+  },
+  {
+    "id": "42013",
+    "lat": 27.173,
+    "lon": -82.924,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C10 - WFS Central Buoy, 25m Isobath"
+  },
+  {
+    "id": "42022",
+    "lat": 27.505,
+    "lon": -83.741,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C12 - WFS Central Buoy, 50m Isobath"
+  },
+  {
+    "id": "42023",
+    "lat": 26.01,
+    "lon": -83.086,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C13 - WFS South Buoy, 50m Isobath"
+  },
+  {
+    "id": "42026",
+    "lat": 25.171,
+    "lon": -83.475,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C22 - Loop Current Pressure Point Buoy, 70m Isobath"
+  },
+  {
+    "id": "42027",
+    "lat": 29.045,
+    "lon": -85.305,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C23 - FLRACEP nWFS Buoy, 45m isobath"
+  },
+  {
+    "id": "42028",
+    "lat": 29.745,
+    "lon": -86.227,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "C24 - FLRACEP nWFS Buoy, 58m isobath"
+  },
+  {
+    "id": "42031",
+    "lat": 30.09,
+    "lon": -88.212,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "West End CP, AL"
+  },
+  {
+    "id": "42043",
+    "lat": 28.982,
+    "lon": -94.899,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TGLO TABS Buoy B"
+  },
+  {
+    "id": "42044",
+    "lat": 26.191,
+    "lon": -97.051,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TGLO TABS Buoy J"
+  },
+  {
+    "id": "42045",
+    "lat": 26.217,
+    "lon": -96.5,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TGLO TABS Buoy K"
+  },
+  {
+    "id": "42048",
+    "lat": 27.939,
+    "lon": -96.843,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TABS D"
+  },
+  {
+    "id": "42049",
+    "lat": 28.351,
+    "lon": -96.006,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TABS W"
+  },
+  {
+    "id": "42050",
+    "lat": 28.842,
+    "lon": -94.242,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TABS F"
+  },
+  {
+    "id": "42051",
+    "lat": 29.635,
+    "lon": -93.642,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "TABS R"
+  },
+  {
+    "id": "42066",
+    "lat": 30.216,
+    "lon": -89.183,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "USM-R2"
+  },
+  {
+    "id": "42067",
+    "lat": 30.05,
+    "lon": -88.583,
+    "type": "other",
+    "met": true,
+    "dart": false,
+    "name": "USM-R1"
+  },
+  {
+    "id": "42084",
+    "lat": 28.988,
+    "lon": -89.649,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Southwest Pass Entrance W, LA (256)"
+  },
+  {
+    "id": "42085",
+    "lat": 17.87,
+    "lon": -66.537,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Southeast of Ponce, PR"
+  },
+  {
+    "id": "42091",
+    "lat": 29.088,
+    "lon": -92.505,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Trinity Shoal, LA (255)"
+  },
+  {
+    "id": "42092",
+    "lat": 27.64,
+    "lon": -97.011,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Aransas Pass Channel Entrance S, TX (252)"
+  },
+  {
+    "id": "42095",
+    "lat": 24.407,
+    "lon": -81.968,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Satan Shoal, FL (244)"
+  },
+  {
+    "id": "42097",
+    "lat": 25.708,
+    "lon": -83.634,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Pulley Ridge, FL (226)"
+  },
+  {
+    "id": "42098",
+    "lat": 27.59,
+    "lon": -82.931,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Egmont Channel Entrance, FL (214)"
+  },
+  {
+    "id": "42099",
+    "lat": 27.352,
+    "lon": -84.275,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Offshore St. Petersburg, FL (144)"
+  },
+  {
+    "id": "42354",
+    "lat": 29.579,
+    "lon": -88.643,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Chandeleur Island SE, LA (279)"
+  },
+  {
+    "id": "42357",
+    "lat": 30.092,
+    "lon": -88.212,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "DISL Sofar Spotter"
+  },
+  {
+    "id": "42407",
+    "lat": 15.276,
+    "lon": -68.191,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTH PUERTO RICO - 230 NM Southwest of San Juan, PR"
+  },
+  {
+    "id": "42409",
+    "lat": 25.799,
+    "lon": -89.291,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "GULF OF AMERICA - 247 NM South of New Orleans, LA"
+  },
+  {
+    "id": "43001",
+    "lat": 8.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8N 110W"
+  },
+  {
+    "id": "43013",
+    "lat": 10.0,
+    "lon": -110.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "10N 110W"
+  },
+  {
+    "id": "43301",
+    "lat": 8.0,
+    "lon": -95.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8N 95W"
+  },
+  {
+    "id": "43412",
+    "lat": 15.5494,
+    "lon": -107.275,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "SOUTHWEST MANZANILLO - 240 NM SW of Manzanillo, MX"
+  },
+  {
+    "id": "43413",
+    "lat": 10.927,
+    "lon": -100.012,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTH ACAPULCO - 360NM South of Acapulco, MX"
+  },
+  {
+    "id": "44022",
+    "lat": 40.883,
+    "lon": -73.728,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Execution Rocks"
+  },
+  {
+    "id": "44024",
+    "lat": 42.325,
+    "lon": -65.909,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Buoy N01 - Northeast Channel"
+  },
+  {
+    "id": "44029",
+    "lat": 42.523,
+    "lon": -70.566,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Buoy A01 - Massachusetts Bay"
+  },
+  {
+    "id": "44030",
+    "lat": 43.179,
+    "lon": -70.426,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Buoy B01 - Western Maine Shelf"
+  },
+  {
+    "id": "44032",
+    "lat": 43.715,
+    "lon": -69.355,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Buoy E01 - Central Maine Shelf"
+  },
+  {
+    "id": "44033",
+    "lat": 44.055,
+    "lon": -68.996,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Buoy F01 - Penobscot Bay"
+  },
+  {
+    "id": "44034",
+    "lat": 44.103,
+    "lon": -68.112,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Buoy I01 - Eastern Maine Shelf"
+  },
+  {
+    "id": "44037",
+    "lat": 43.497,
+    "lon": -67.876,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Buoy M01 - Jordan Basin"
+  },
+  {
+    "id": "44039",
+    "lat": 41.138,
+    "lon": -72.655,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Central Long Island Sound"
+  },
+  {
+    "id": "44040",
+    "lat": 40.956,
+    "lon": -73.58,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Western Long Island Sound"
+  },
+  {
+    "id": "44041",
+    "lat": 37.211,
+    "lon": -76.787,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Jamestown, VA"
+  },
+  {
+    "id": "44042",
+    "lat": 38.033,
+    "lon": -76.335,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Potomac, MD"
+  },
+  {
+    "id": "44043",
+    "lat": 39.152,
+    "lon": -76.391,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Patapsco, MD"
+  },
+  {
+    "id": "44056",
+    "lat": 36.2,
+    "lon": -75.714,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Duck FRF, NC"
+  },
+  {
+    "id": "44057",
+    "lat": 39.54,
+    "lon": -76.074,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Susquehanna, MD"
+  },
+  {
+    "id": "44058",
+    "lat": 37.567,
+    "lon": -76.257,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Stingray Point, VA"
+  },
+  {
+    "id": "44061",
+    "lat": 38.788,
+    "lon": -77.036,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Upper Potomac, MD"
+  },
+  {
+    "id": "44062",
+    "lat": 38.556,
+    "lon": -76.415,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Gooses Reef, MD"
+  },
+  {
+    "id": "44063",
+    "lat": 38.963,
+    "lon": -76.448,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Annapolis, MD"
+  },
+  {
+    "id": "44064",
+    "lat": 36.998,
+    "lon": -76.087,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "First Landing, VA"
+  },
+  {
+    "id": "44069",
+    "lat": 40.699,
+    "lon": -73.087,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Great South Bay"
+  },
+  {
+    "id": "44072",
+    "lat": 37.201,
+    "lon": -76.266,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "York Spit, VA "
+  },
+  {
+    "id": "44073",
+    "lat": 43.02,
+    "lon": -70.54,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "CO2 Gulf of Maine Buoy"
+  },
+  {
+    "id": "44078",
+    "lat": 59.94,
+    "lon": -39.52,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "OOI Irminger Sea Surface Mooring"
+  },
+  {
+    "id": "44079",
+    "lat": 36.175,
+    "lon": -74.827,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "OOI Pioneer - Mid-Atlantic Bight Northern Surface Mooring"
+  },
+  {
+    "id": "44080",
+    "lat": 39.223,
+    "lon": -76.528,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Baltimore"
+  },
+  {
+    "id": "44084",
+    "lat": 38.537,
+    "lon": -75.044,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Bethany Beach, DE (263)"
+  },
+  {
+    "id": "44086",
+    "lat": 36.001,
+    "lon": -75.421,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Nags Head, NC (243)"
+  },
+  {
+    "id": "44087",
+    "lat": 37.044,
+    "lon": -76.13,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Thimble Shoal, VA (240)"
+  },
+  {
+    "id": "44088",
+    "lat": 36.612,
+    "lon": -74.839,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Virginia Beach Offshore, VA (171)"
+  },
+  {
+    "id": "44089",
+    "lat": 37.756,
+    "lon": -75.325,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Wallops Island, VA (224)"
+  },
+  {
+    "id": "44091",
+    "lat": 39.772,
+    "lon": -73.769,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Barnegat, NJ (209)"
+  },
+  {
+    "id": "44095",
+    "lat": 35.75,
+    "lon": -75.33,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Oregon Inlet, NC (192)"
+  },
+  {
+    "id": "44097",
+    "lat": 40.967,
+    "lon": -71.124,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Block Island, RI (154)"
+  },
+  {
+    "id": "44098",
+    "lat": 42.8,
+    "lon": -70.169,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Jeffrey's Ledge, NH (160)"
+  },
+  {
+    "id": "44099",
+    "lat": 36.915,
+    "lon": -75.722,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Cape Henry, VA (147)"
+  },
+  {
+    "id": "44100",
+    "lat": 36.258,
+    "lon": -75.593,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Duck FRF 26m, NC (430)"
+  },
+  {
+    "id": "44137",
+    "lat": 42.26,
+    "lon": -62.03,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "East Scotia Slope"
+  },
+  {
+    "id": "44139",
+    "lat": 44.24,
+    "lon": -57.1,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Banqureau Banks"
+  },
+  {
+    "id": "44150",
+    "lat": 42.5,
+    "lon": -64.02,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "La Have Bank"
+  },
+  {
+    "id": "44258",
+    "lat": 44.5,
+    "lon": -63.4,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Halifax Harbour"
+  },
+  {
+    "id": "44402",
+    "lat": 39.314,
+    "lon": -70.717,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST BLOCK CANYON - 130 NM SE of Fire Island, NY"
+  },
+  {
+    "id": "44403",
+    "lat": 41.928,
+    "lon": -61.664,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SABLE ISLAND BANK - 437 NM E of Boston, MA"
+  },
+  {
+    "id": "44488",
+    "lat": 45.44,
+    "lon": -60.95,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "East of Chedabucto Bay"
+  },
+  {
+    "id": "44489",
+    "lat": 45.49,
+    "lon": -61.14,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "West Chedabucto Bay"
+  },
+  {
+    "id": "44490",
+    "lat": 44.66,
+    "lon": -66.37,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "West Bay of Fundy"
+  },
+  {
+    "id": "45013",
+    "lat": 43.1,
+    "lon": -87.85,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "ATW20 - Atwater Park, WI"
+  },
+  {
+    "id": "45014",
+    "lat": 44.794,
+    "lon": -87.758,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "GB17 - South Green Bay, WI"
+  },
+  {
+    "id": "45022",
+    "lat": 45.404,
+    "lon": -85.088,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Little Traverse Bay Buoy, MI"
+  },
+  {
+    "id": "45023",
+    "lat": 47.27,
+    "lon": -88.607,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "North Entry Buoy, North Keweenaw Peninsula, MI"
+  },
+  {
+    "id": "45024",
+    "lat": 43.977,
+    "lon": -86.56,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Ludington Buoy, MI"
+  },
+  {
+    "id": "45025",
+    "lat": 46.969,
+    "lon": -88.398,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "South Entry Buoy, South Keweenaw Peninsula, MI"
+  },
+  {
+    "id": "45026",
+    "lat": 41.982,
+    "lon": -86.619,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Cook Nuclear Plant Buoy, Stevensville, MI"
+  },
+  {
+    "id": "45027",
+    "lat": 46.86,
+    "lon": -91.93,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "McQuade Harbor Nearshore, MN"
+  },
+  {
+    "id": "45028",
+    "lat": 46.814,
+    "lon": -91.829,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Western Lake Superior"
+  },
+  {
+    "id": "45029",
+    "lat": 42.9,
+    "lon": -86.272,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Holland Buoy, MI"
+  },
+  {
+    "id": "45132",
+    "lat": 42.46,
+    "lon": -81.22,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Port Stanley"
+  },
+  {
+    "id": "45135",
+    "lat": 43.78,
+    "lon": -76.87,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Prince Edward Pt"
+  },
+  {
+    "id": "45136",
+    "lat": 48.54,
+    "lon": -86.95,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Slate Island"
+  },
+  {
+    "id": "45137",
+    "lat": 45.54,
+    "lon": -81.02,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Georgian Bay"
+  },
+  {
+    "id": "45139",
+    "lat": 43.25,
+    "lon": -79.53,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "West Lake Ontario - Grimsby"
+  },
+  {
+    "id": "45140",
+    "lat": 50.8,
+    "lon": -96.73,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Winnipeg S. Basin"
+  },
+  {
+    "id": "45141",
+    "lat": 61.18,
+    "lon": -115.31,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Great Slave Lake"
+  },
+  {
+    "id": "45142",
+    "lat": 42.74,
+    "lon": -79.29,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Port Colborne"
+  },
+  {
+    "id": "45143",
+    "lat": 44.94,
+    "lon": -80.627,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "South Georgian Bay"
+  },
+  {
+    "id": "45144",
+    "lat": 53.23,
+    "lon": -98.29,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Winnipeg North"
+  },
+  {
+    "id": "45145",
+    "lat": 51.87,
+    "lon": -96.97,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Winnipeg Narrows"
+  },
+  {
+    "id": "45147",
+    "lat": 42.43,
+    "lon": -82.68,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake St Clair"
+  },
+  {
+    "id": "45148",
+    "lat": 49.65,
+    "lon": -94.5,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake of the Woods"
+  },
+  {
+    "id": "45149",
+    "lat": 43.54,
+    "lon": -82.08,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Southern Lake Huron"
+  },
+  {
+    "id": "45150",
+    "lat": 61.98,
+    "lon": -114.13,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Great Slave Lake, North Arm"
+  },
+  {
+    "id": "45151",
+    "lat": 44.5,
+    "lon": -79.37,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Simcoe"
+  },
+  {
+    "id": "45152",
+    "lat": 46.23,
+    "lon": -79.72,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Nipissing"
+  },
+  {
+    "id": "45154",
+    "lat": 46.05,
+    "lon": -82.64,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "North Channel East"
+  },
+  {
+    "id": "45159",
+    "lat": 43.77,
+    "lon": -78.98,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "NW Lake Ontario Ajax"
+  },
+  {
+    "id": "45161",
+    "lat": 43.185,
+    "lon": -86.352,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Muskegon Buoy, MI"
+  },
+  {
+    "id": "45162",
+    "lat": 44.988,
+    "lon": -83.269,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Thunder Bay Buoy, Alpena, MI"
+  },
+  {
+    "id": "45163",
+    "lat": 43.983,
+    "lon": -83.599,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Saginaw Bay Buoy, MI"
+  },
+  {
+    "id": "45164",
+    "lat": 41.748,
+    "lon": -81.698,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Cleveland Buoy, OH"
+  },
+  {
+    "id": "45165",
+    "lat": 41.702,
+    "lon": -83.261,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Toledo Water Intake Buoy, Oregon, OH"
+  },
+  {
+    "id": "45166",
+    "lat": 44.785,
+    "lon": -73.258,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Champlain - Inland Sea"
+  },
+  {
+    "id": "45167",
+    "lat": 42.185,
+    "lon": -80.135,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Erie Nearshore Buoy, Erie, PA"
+  },
+  {
+    "id": "45168",
+    "lat": 42.397,
+    "lon": -86.331,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "South Haven Buoy, MI"
+  },
+  {
+    "id": "45170",
+    "lat": 41.755,
+    "lon": -86.968,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Michigan City Buoy, IN"
+  },
+  {
+    "id": "45171",
+    "lat": 46.724,
+    "lon": -87.411,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Granite Island Buoy, Granite Island, MI"
+  },
+  {
+    "id": "45172",
+    "lat": 46.74,
+    "lon": -85.98,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Grand Marais Buoy, Grand Marais, MI"
+  },
+  {
+    "id": "45173",
+    "lat": 46.573,
+    "lon": -86.572,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Munising Buoy, Munising, MI"
+  },
+  {
+    "id": "45174",
+    "lat": 42.135,
+    "lon": -87.655,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Wilmette Buoy, IL"
+  },
+  {
+    "id": "45175",
+    "lat": 45.825,
+    "lon": -84.772,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Mackinac Straits West, Mackinaw City, MI "
+  },
+  {
+    "id": "45176",
+    "lat": 41.55,
+    "lon": -81.765,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Cleveland Intake Crib Buoy, OH"
+  },
+  {
+    "id": "45177",
+    "lat": 41.894,
+    "lon": -87.613,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Ohio St. Beach, Chicago, IL"
+  },
+  {
+    "id": "45183",
+    "lat": 44.982,
+    "lon": -85.831,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Sleeping Bear Dunes"
+  },
+  {
+    "id": "45184",
+    "lat": 44.55,
+    "lon": -87.959,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Green Bay East Buoy"
+  },
+  {
+    "id": "45185",
+    "lat": 44.577,
+    "lon": -87.987,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Green Bay West Buoy"
+  },
+  {
+    "id": "45186",
+    "lat": 42.368,
+    "lon": -87.795,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Waukegan Buoy, IL"
+  },
+  {
+    "id": "45187",
+    "lat": 42.491,
+    "lon": -87.779,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Winthrop Harbor Buoy, IL"
+  },
+  {
+    "id": "45194",
+    "lat": 45.804,
+    "lon": -84.792,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "McGulpin Point North, MI (253)"
+  },
+  {
+    "id": "45196",
+    "lat": 41.521,
+    "lon": -81.88,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Rocky River, OH"
+  },
+  {
+    "id": "45197",
+    "lat": 41.619,
+    "lon": -81.617,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Euclid, OH"
+  },
+  {
+    "id": "45198",
+    "lat": 41.892,
+    "lon": -87.563,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Chicago Buoy"
+  },
+  {
+    "id": "45199",
+    "lat": 42.702,
+    "lon": -87.647,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Salmon Unlimited Wisconsin"
+  },
+  {
+    "id": "45200",
+    "lat": 41.724,
+    "lon": -83.37,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Maumee Bay Buoy"
+  },
+  {
+    "id": "45201",
+    "lat": 41.601,
+    "lon": -82.781,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Erie Islands Buoy"
+  },
+  {
+    "id": "45202",
+    "lat": 41.532,
+    "lon": -82.941,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Port Clinton Buoy"
+  },
+  {
+    "id": "45203",
+    "lat": 41.393,
+    "lon": -82.512,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Huron Buoy"
+  },
+  {
+    "id": "45204",
+    "lat": 41.508,
+    "lon": -82.115,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Sheffield Buoy"
+  },
+  {
+    "id": "45205",
+    "lat": 41.501,
+    "lon": -81.748,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Edgewater Beach Buoy"
+  },
+  {
+    "id": "45206",
+    "lat": 41.585,
+    "lon": -81.583,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Euclid Beach Buoy"
+  },
+  {
+    "id": "45207",
+    "lat": 41.725,
+    "lon": -81.37,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Fairport Harbor Buoy"
+  },
+  {
+    "id": "45208",
+    "lat": 41.908,
+    "lon": -80.813,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Ashtabula Buoy"
+  },
+  {
+    "id": "45209",
+    "lat": 43.129,
+    "lon": -82.391,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lakeport Buoy, MI"
+  },
+  {
+    "id": "45210",
+    "lat": 44.055,
+    "lon": -87.05,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Rawley Point East, WI (269)"
+  },
+  {
+    "id": "45211",
+    "lat": 46.973,
+    "lon": -86.568,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Grand Island North, MI (268)"
+  },
+  {
+    "id": "45212",
+    "lat": 45.351,
+    "lon": -82.84,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "North Huron Spotter"
+  },
+  {
+    "id": "45213",
+    "lat": 47.585,
+    "lon": -86.585,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "East Superior Spotter"
+  },
+  {
+    "id": "45214",
+    "lat": 42.674,
+    "lon": -87.026,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "South Michigan Spotter"
+  },
+  {
+    "id": "45215",
+    "lat": 43.501,
+    "lon": -76.539,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Oswego, NY (274)"
+  },
+  {
+    "id": "45216",
+    "lat": 46.907,
+    "lon": -89.354,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Ontonagon, MI"
+  },
+  {
+    "id": "45219",
+    "lat": 47.021,
+    "lon": -91.625,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Two Harbors Nearshore Buoy"
+  },
+  {
+    "id": "46004",
+    "lat": 50.93,
+    "lon": -136.1,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Middle Nomad"
+  },
+  {
+    "id": "46036",
+    "lat": 48.36,
+    "lon": -133.94,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "South Nomad"
+  },
+  {
+    "id": "46092",
+    "lat": 36.751,
+    "lon": -122.029,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "MBM1"
+  },
+  {
+    "id": "46096",
+    "lat": 46.173,
+    "lon": -124.127,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Columbia River Entrance - SATURN Station #02 Offshore"
+  },
+  {
+    "id": "46097",
+    "lat": 44.639,
+    "lon": -124.304,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "OOI Newport Shelf"
+  },
+  {
+    "id": "46098",
+    "lat": 44.378,
+    "lon": -124.947,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "OOI Waldport Offshore"
+  },
+  {
+    "id": "46099",
+    "lat": 46.988,
+    "lon": -124.567,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "OOI Westport Shelf"
+  },
+  {
+    "id": "46100",
+    "lat": 46.851,
+    "lon": -124.964,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "OOI Westport Offshore"
+  },
+  {
+    "id": "46108",
+    "lat": 59.598,
+    "lon": -151.828,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Lower Cook Inlet (204)"
+  },
+  {
+    "id": "46116",
+    "lat": 46.287,
+    "lon": -124.016,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "SATURN Estuary Station #07, Baker Bay, WA"
+  },
+  {
+    "id": "46117",
+    "lat": 46.176,
+    "lon": -123.869,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "SATURN Estuary Station #09, Youngs Bay, OR"
+  },
+  {
+    "id": "46118",
+    "lat": 48.724,
+    "lon": -122.576,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Se'lhaem Bellingham Bay"
+  },
+  {
+    "id": "46119",
+    "lat": 47.967,
+    "lon": -124.95,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Cha'Ba La Push"
+  },
+  {
+    "id": "46120",
+    "lat": 47.761,
+    "lon": -122.397,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Pt Wells, WA (U of Wash)"
+  },
+  {
+    "id": "46121",
+    "lat": 47.28,
+    "lon": -122.73,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Carr Inlet, WA (U of Wash) "
+  },
+  {
+    "id": "46122",
+    "lat": 47.803,
+    "lon": -122.803,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Dabob Bay, WA (U of Wash)"
+  },
+  {
+    "id": "46123",
+    "lat": 47.375,
+    "lon": -123.008,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Twanoh - Hood Canal, WA (U of Wash)"
+  },
+  {
+    "id": "46124",
+    "lat": 47.422,
+    "lon": -123.113,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Hoodsport - Hood Canal, WA (U of Wash)"
+  },
+  {
+    "id": "46125",
+    "lat": 47.907,
+    "lon": -122.627,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Hansville - Hood Canal, WA"
+  },
+  {
+    "id": "46128",
+    "lat": 43.292,
+    "lon": -124.538,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Buoy CB-06 - West of Coos Bay, OR"
+  },
+  {
+    "id": "46131",
+    "lat": 49.91,
+    "lon": -124.98,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Sentry Shoal"
+  },
+  {
+    "id": "46132",
+    "lat": 49.78,
+    "lon": -127.89,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "South Brooks"
+  },
+  {
+    "id": "46145",
+    "lat": 54.37,
+    "lon": -132.42,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Central Dixon Entrance Buoy"
+  },
+  {
+    "id": "46146",
+    "lat": 49.34,
+    "lon": -123.73,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Halibut Bank"
+  },
+  {
+    "id": "46147",
+    "lat": 51.83,
+    "lon": -131.22,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "South Moresby"
+  },
+  {
+    "id": "46181",
+    "lat": 53.83,
+    "lon": -128.83,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Nanakwa Shoal"
+  },
+  {
+    "id": "46183",
+    "lat": 53.62,
+    "lon": -131.1,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "North Hecate Strait"
+  },
+  {
+    "id": "46184",
+    "lat": 53.92,
+    "lon": -138.85,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "North Nomad"
+  },
+  {
+    "id": "46185",
+    "lat": 52.42,
+    "lon": -129.79,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "South Hecate Strait"
+  },
+  {
+    "id": "46204",
+    "lat": 51.38,
+    "lon": -128.77,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "West Sea Otter"
+  },
+  {
+    "id": "46205",
+    "lat": 54.18,
+    "lon": -134.32,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "West Dixon Entrance"
+  },
+  {
+    "id": "46206",
+    "lat": 48.84,
+    "lon": -126.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "La Perouse Bank"
+  },
+  {
+    "id": "46207",
+    "lat": 50.87,
+    "lon": -129.92,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "East Dellwood"
+  },
+  {
+    "id": "46208",
+    "lat": 52.52,
+    "lon": -132.69,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "West Moresby"
+  },
+  {
+    "id": "46211",
+    "lat": 46.857,
+    "lon": -124.243,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Grays Harbor, WA (036)"
+  },
+  {
+    "id": "46213",
+    "lat": 40.292,
+    "lon": -124.748,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Cape Mendocino, CA (094)"
+  },
+  {
+    "id": "46214",
+    "lat": 37.937,
+    "lon": -123.463,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Point Reyes, CA (029)"
+  },
+  {
+    "id": "46215",
+    "lat": 35.204,
+    "lon": -120.859,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Diablo Canyon, CA (076)"
+  },
+  {
+    "id": "46218",
+    "lat": 34.452,
+    "lon": -120.78,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Harvest, CA (071)"
+  },
+  {
+    "id": "46219",
+    "lat": 33.226,
+    "lon": -119.891,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "San Nicolas Island, CA (067)"
+  },
+  {
+    "id": "46221",
+    "lat": 33.86,
+    "lon": -118.641,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Santa Monica Bay, CA (028)"
+  },
+  {
+    "id": "46222",
+    "lat": 33.618,
+    "lon": -118.317,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "San Pedro, CA (092)"
+  },
+  {
+    "id": "46224",
+    "lat": 33.178,
+    "lon": -117.472,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Oceanside Offshore, CA (045)"
+  },
+  {
+    "id": "46225",
+    "lat": 32.933,
+    "lon": -117.391,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Torrey Pines Outer, CA (100)"
+  },
+  {
+    "id": "46229",
+    "lat": 43.772,
+    "lon": -124.549,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "UMPQUA OFFSHORE, OR (139)"
+  },
+  {
+    "id": "46232",
+    "lat": 32.517,
+    "lon": -117.425,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Point Loma South, CA (191)"
+  },
+  {
+    "id": "46235",
+    "lat": 32.57,
+    "lon": -117.169,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Imperial Beach Nearshore, CA (155)"
+  },
+  {
+    "id": "46236",
+    "lat": 36.759,
+    "lon": -121.95,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Monterey Canyon Outer, CA (156)"
+  },
+  {
+    "id": "46237",
+    "lat": 37.788,
+    "lon": -122.634,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "San Francisco Bar, CA (142)"
+  },
+  {
+    "id": "46239",
+    "lat": 36.335,
+    "lon": -122.104,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Point Sur, CA (157)"
+  },
+  {
+    "id": "46240",
+    "lat": 36.626,
+    "lon": -121.907,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Cabrillo Point, Monterey Bay, CA (158)"
+  },
+  {
+    "id": "46242",
+    "lat": 33.22,
+    "lon": -117.439,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Camp Pendleton Nearshore, CA (043)"
+  },
+  {
+    "id": "46243",
+    "lat": 46.215,
+    "lon": -124.129,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Clatsop Spit, OR (162)"
+  },
+  {
+    "id": "46244",
+    "lat": 40.896,
+    "lon": -124.358,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Humboldt Bay, North Spit, CA (168)"
+  },
+  {
+    "id": "46246",
+    "lat": 49.903,
+    "lon": -145.246,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Ocean Station PAPA (166)"
+  },
+  {
+    "id": "46248",
+    "lat": 46.133,
+    "lon": -124.64,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Astoria Canyon, OR (179)"
+  },
+  {
+    "id": "46251",
+    "lat": 33.769,
+    "lon": -119.565,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Santa Cruz Basin, CA (203)"
+  },
+  {
+    "id": "46253",
+    "lat": 33.576,
+    "lon": -118.181,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "San Pedro South, CA (213)"
+  },
+  {
+    "id": "46254",
+    "lat": 32.868,
+    "lon": -117.267,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "SCRIPPS Nearshore, CA (201)"
+  },
+  {
+    "id": "46256",
+    "lat": 33.7,
+    "lon": -118.201,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Long Beach Channel, CA (215)"
+  },
+  {
+    "id": "46258",
+    "lat": 32.749,
+    "lon": -117.502,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Mission Bay West, CA (220)"
+  },
+  {
+    "id": "46259",
+    "lat": 34.774,
+    "lon": -121.491,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Santa Lucia Escarpment, CA (222)"
+  },
+  {
+    "id": "46265",
+    "lat": 64.474,
+    "lon": -165.479,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Nome, AK (241)"
+  },
+  {
+    "id": "46266",
+    "lat": 32.957,
+    "lon": -117.279,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Del Mar Nearshore, CA (153)"
+  },
+  {
+    "id": "46267",
+    "lat": 48.173,
+    "lon": -123.607,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Angeles Point, WA (248)"
+  },
+  {
+    "id": "46268",
+    "lat": 34.022,
+    "lon": -118.578,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Topanga Nearshore, CA (103)"
+  },
+  {
+    "id": "46273",
+    "lat": 32.93,
+    "lon": -117.274,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Torrey Pines Inner, CA (101)"
+  },
+  {
+    "id": "46274",
+    "lat": 33.062,
+    "lon": -117.314,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Leucadia Nearshore, CA (262)"
+  },
+  {
+    "id": "46275",
+    "lat": 33.291,
+    "lon": -117.501,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Red Beach Nearshore, CA (264)"
+  },
+  {
+    "id": "46276",
+    "lat": 36.845,
+    "lon": -121.825,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Pajaro Beach, CA (266)"
+  },
+  {
+    "id": "46277",
+    "lat": 33.336,
+    "lon": -117.659,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Green Beach Offshore, CA (271)"
+  },
+  {
+    "id": "46278",
+    "lat": 45.561,
+    "lon": -123.991,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Tillamook Bay South Jetty, OR (270)"
+  },
+  {
+    "id": "46279",
+    "lat": 36.838,
+    "lon": -121.82,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Pajaro Beach South, CA (267)"
+  },
+  {
+    "id": "46280",
+    "lat": 44.575,
+    "lon": -124.234,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Newport PWS North (277)"
+  },
+  {
+    "id": "46281",
+    "lat": 44.559,
+    "lon": -124.233,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Newport PWS South, OR (278)"
+  },
+  {
+    "id": "46283",
+    "lat": 44.567,
+    "lon": -124.237,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Yaquina Channel SW, OR (280)"
+  },
+  {
+    "id": "46284",
+    "lat": 36.93,
+    "lon": -121.934,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Soquel Cove South, CA (281)"
+  },
+  {
+    "id": "46285",
+    "lat": 33.445,
+    "lon": -117.68,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Capistrano Beach Nearshore, CA (284)"
+  },
+  {
+    "id": "46303",
+    "lat": 49.02,
+    "lon": -123.43,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Southern Georgia Strait"
+  },
+  {
+    "id": "46304",
+    "lat": 49.3,
+    "lon": -123.36,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Entrance To English Bay"
+  },
+  {
+    "id": "46402",
+    "lat": 50.913,
+    "lon": -164.147,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": " South Dutch Harbor - 220 NM SSE of Dutch Harbor, AK"
+  },
+  {
+    "id": "46403",
+    "lat": 52.654,
+    "lon": -156.813,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST SHUMAGIN ISLAND - 186 NM SE of Shumagin Is, AK"
+  },
+  {
+    "id": "46404",
+    "lat": 45.852,
+    "lon": -128.745,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "WEST ASTORIA - 230 NM West of Astoria, OR"
+  },
+  {
+    "id": "46407",
+    "lat": 42.704,
+    "lon": -128.895,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NEWPORT - 210NM West of Coos Bay, OR"
+  },
+  {
+    "id": "46408",
+    "lat": 49.677,
+    "lon": -169.825,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": " NIKOLSKI - 212 NM South of Umnak Is, AK"
+  },
+  {
+    "id": "46409",
+    "lat": 55.338,
+    "lon": -148.575,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST KODIAK - 210 NM SE of Kodiak, AK"
+  },
+  {
+    "id": "46410",
+    "lat": 57.649,
+    "lon": -143.769,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTH CORDOVA - 188 NM SSE of Cordova, AK"
+  },
+  {
+    "id": "46411",
+    "lat": 39.337,
+    "lon": -127.04,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Mendocino - 150 NM West of Mendocino Bay, CA"
+  },
+  {
+    "id": "46413",
+    "lat": 48.045,
+    "lon": -173.897,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTH-SOUTHEAST ADAK - 243 NM SSE of Adak Island, AK"
+  },
+  {
+    "id": "46414",
+    "lat": 53.756,
+    "lon": -152.456,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST CHIRIKOF - 165 NM SE of Chirikof Island, AK"
+  },
+  {
+    "id": "46415",
+    "lat": 54.6657,
+    "lon": -136.245,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "SOUTHWEST JUNEAU - 370 NM SW of Juneau, AK"
+  },
+  {
+    "id": "46416",
+    "lat": 49.939,
+    "lon": -134.427,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "WEST VANCOUVER - 442NM West of Vancouver, BC, Canada"
+  },
+  {
+    "id": "46419",
+    "lat": 48.815,
+    "lon": -129.623,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTHWEST SEATTLE - 300 NM WNW of Seattle, WA"
+  },
+  {
+    "id": "46518",
+    "lat": 44.5,
+    "lon": -170.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Drifting Buoy"
+  },
+  {
+    "id": "51006",
+    "lat": 9.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "9N 140W"
+  },
+  {
+    "id": "51007",
+    "lat": 5.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5N 140W"
+  },
+  {
+    "id": "51008",
+    "lat": 2.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 140W"
+  },
+  {
+    "id": "51009",
+    "lat": -2.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 140W"
+  },
+  {
+    "id": "51010",
+    "lat": 0.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 170W"
+  },
+  {
+    "id": "51011",
+    "lat": 0.0,
+    "lon": -125.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 125W"
+  },
+  {
+    "id": "51014",
+    "lat": -5.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5S 140W"
+  },
+  {
+    "id": "51016",
+    "lat": 2.0,
+    "lon": -125.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 125W"
+  },
+  {
+    "id": "51017",
+    "lat": -2.0,
+    "lon": -125.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 125W"
+  },
+  {
+    "id": "51021",
+    "lat": 2.0,
+    "lon": -155.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 155W"
+  },
+  {
+    "id": "51022",
+    "lat": -2.0,
+    "lon": -155.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 155W"
+  },
+  {
+    "id": "51023",
+    "lat": 0.0,
+    "lon": -155.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 155W"
+  },
+  {
+    "id": "51045",
+    "lat": 19.734,
+    "lon": -155.082,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Hilo Bay, HI"
+  },
+  {
+    "id": "51046",
+    "lat": 20.024,
+    "lon": -155.828,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Kawaihai, HI"
+  },
+  {
+    "id": "51201",
+    "lat": 21.671,
+    "lon": -158.118,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Waimea Bay, HI (106)"
+  },
+  {
+    "id": "51202",
+    "lat": 21.414,
+    "lon": -157.681,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Mokapu Point, HI (098)"
+  },
+  {
+    "id": "51205",
+    "lat": 21.018,
+    "lon": -156.421,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Pauwela, Maui, HI (187)"
+  },
+  {
+    "id": "51206",
+    "lat": 19.779,
+    "lon": -154.97,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Hilo, Hawaii, HI (188)"
+  },
+  {
+    "id": "51207",
+    "lat": 21.477,
+    "lon": -157.752,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Kaneohe Bay, HI (198)"
+  },
+  {
+    "id": "51208",
+    "lat": 22.285,
+    "lon": -159.574,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Hanalei, Kauai, HI (202)"
+  },
+  {
+    "id": "51209",
+    "lat": -14.273,
+    "lon": -170.501,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Aunuu, American Samoa (189)"
+  },
+  {
+    "id": "51210",
+    "lat": 21.477,
+    "lon": -157.757,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Kaneohe Bay, WETS, HI (225)"
+  },
+  {
+    "id": "51211",
+    "lat": 21.297,
+    "lon": -157.959,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Pearl Harbor Entrance, HI (233)"
+  },
+  {
+    "id": "51212",
+    "lat": 21.323,
+    "lon": -158.149,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Barbers Point, Kalaeloa, HI (238)"
+  },
+  {
+    "id": "51213",
+    "lat": 20.75,
+    "lon": -157.002,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Kaumalapau Southwest, Lanai, HI (239)"
+  },
+  {
+    "id": "51214",
+    "lat": -14.296,
+    "lon": -170.875,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "King-Poloa, American Samoa (273)"
+  },
+  {
+    "id": "51303",
+    "lat": 5.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5N 170W"
+  },
+  {
+    "id": "51304",
+    "lat": -5.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5S 170W"
+  },
+  {
+    "id": "51305",
+    "lat": 2.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 170W"
+  },
+  {
+    "id": "51306",
+    "lat": -2.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 170W"
+  },
+  {
+    "id": "51309",
+    "lat": 8.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8N 170W"
+  },
+  {
+    "id": "51310",
+    "lat": -8.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8S 170W"
+  },
+  {
+    "id": "51311",
+    "lat": 0.0,
+    "lon": -140.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 140W"
+  },
+  {
+    "id": "51312",
+    "lat": 10.0,
+    "lon": -170.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "10N 170W"
+  },
+  {
+    "id": "51407",
+    "lat": 19.53,
+    "lon": -156.601,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "HAWAII - 34NM West of Kailua-Kona, HI"
+  },
+  {
+    "id": "51425",
+    "lat": -9.511,
+    "lon": -176.258,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTHWEST APIA - 370 NM NW of Apia, Samoa"
+  },
+  {
+    "id": "51wh0",
+    "lat": 22.0,
+    "lon": -157.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "WHOTS - Woods Hole Ocean Time-series"
+  },
+  {
+    "id": "52001",
+    "lat": 2.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 165E"
+  },
+  {
+    "id": "52002",
+    "lat": -2.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 165E"
+  },
+  {
+    "id": "52003",
+    "lat": 5.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5N 165E"
+  },
+  {
+    "id": "52004",
+    "lat": -5.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "5S 165E"
+  },
+  {
+    "id": "52006",
+    "lat": 8.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8N 165E"
+  },
+  {
+    "id": "52007",
+    "lat": -8.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "8S 165E"
+  },
+  {
+    "id": "52013",
+    "lat": 10.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "10N 165E"
+  },
+  {
+    "id": "52200",
+    "lat": 13.354,
+    "lon": 144.788,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Ipan, Guam (121)"
+  },
+  {
+    "id": "52201",
+    "lat": 7.078,
+    "lon": 171.384,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Kalo, Majuro, Marshall Islands (163)"
+  },
+  {
+    "id": "52202",
+    "lat": 13.683,
+    "lon": 144.816,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Ritidian Point, Guam (196)"
+  },
+  {
+    "id": "52211",
+    "lat": 15.268,
+    "lon": 145.662,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Tanapag, Saipan, NMI (197)"
+  },
+  {
+    "id": "52212",
+    "lat": 7.63,
+    "lon": 134.671,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Ngaraard, Babeldaob, Palau (219)"
+  },
+  {
+    "id": "52213",
+    "lat": 7.081,
+    "lon": 158.244,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "North Point, Pohnpei, Micronesia (178)"
+  },
+  {
+    "id": "52214",
+    "lat": 9.677,
+    "lon": 138.178,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Rumung, Yap, Micronesia (272)"
+  },
+  {
+    "id": "52215",
+    "lat": 5.241,
+    "lon": 163.001,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "UTWE, KOSRAE, MICRONESIA (276)"
+  },
+  {
+    "id": "52310",
+    "lat": 2.0,
+    "lon": 180.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2N 180W"
+  },
+  {
+    "id": "52311",
+    "lat": 0.0,
+    "lon": 180.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 180W"
+  },
+  {
+    "id": "52312",
+    "lat": -2.0,
+    "lon": 180.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "2S 180W"
+  },
+  {
+    "id": "52321",
+    "lat": 0.0,
+    "lon": 165.0,
+    "type": "tao",
+    "met": false,
+    "dart": false,
+    "name": "0 165E"
+  },
+  {
+    "id": "52401",
+    "lat": 19.285,
+    "lon": 155.739,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NORTHEAST SAIPAN - 610 NM ENE of Saipan"
+  },
+  {
+    "id": "52402",
+    "lat": 11.928,
+    "lon": 153.876,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTHEAST SAIPAN - 540NM ESE of Saipan"
+  },
+  {
+    "id": "52403",
+    "lat": 4.018,
+    "lon": 145.628,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTH MANUS - 345NM North of Manus Is , New Guinea"
+  },
+  {
+    "id": "52404",
+    "lat": 20.685,
+    "lon": 132.25,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NORTH PHILIPPINE SEA - 750 NM NE of Manila, Philippines"
+  },
+  {
+    "id": "52405",
+    "lat": 12.992,
+    "lon": 132.232,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "SOUTH PHILIPPINE SEA -725 NM West of Agana, Guam"
+  },
+  {
+    "id": "52406",
+    "lat": -5.374,
+    "lon": 164.99,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NORTHEAST SOLOMON - 370NM NE of Guadalcanal"
+  },
+  {
+    "id": "53005",
+    "lat": -8.0,
+    "lon": 81.0,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "53006",
+    "lat": -12.0,
+    "lon": 81.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "53009",
+    "lat": -12.0,
+    "lon": 93.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "53040",
+    "lat": -8.0,
+    "lon": 95.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "53056",
+    "lat": -5.0,
+    "lon": 95.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": ""
+  },
+  {
+    "id": "5401000",
+    "lat": -38.2,
+    "lon": -179.797,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZC - Offshore Gisborne Hikurangi"
+  },
+  {
+    "id": "5401001",
+    "lat": -36.049,
+    "lon": -177.708,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NZE - Offshore East Cape Kermadec"
+  },
+  {
+    "id": "5401002",
+    "lat": -29.683,
+    "lon": -175.012,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NZF - Offshore Raoul Island Kermadec"
+  },
+  {
+    "id": "5401003",
+    "lat": -23.352,
+    "lon": -173.402,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZG - Offshore Tongatapu Tonga"
+  },
+  {
+    "id": "5401004",
+    "lat": -20.088,
+    "lon": -171.863,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZH - Offshore Niue Tonga"
+  },
+  {
+    "id": "5401005",
+    "lat": -16.889,
+    "lon": -171.191,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZI - Offshore Samoa Tonga"
+  },
+  {
+    "id": "5501002",
+    "lat": -42.371,
+    "lon": 176.911,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZA - Offshore Wellington Hikurangi"
+  },
+  {
+    "id": "5501003",
+    "lat": -40.599,
+    "lon": 179.096,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NZB - Offshore Hawke's Bay Hikurangi"
+  },
+  {
+    "id": "5501004",
+    "lat": -36.1,
+    "lon": 178.604,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZD - Offshore Bay of Plenty Kermadec"
+  },
+  {
+    "id": "5501005",
+    "lat": -26.667,
+    "lon": 163.955,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZJ - Offshore Norfolk Island New Hebrides"
+  },
+  {
+    "id": "5501006",
+    "lat": -24.309,
+    "lon": 169.499,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "NZK - Offshore New Caledonia New Hebrides"
+  },
+  {
+    "id": "5501007",
+    "lat": -19.31,
+    "lon": 166.782,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "NZL - Offshore Vanuatu New Hebrides"
+  },
+  {
+    "id": "55012",
+    "lat": -15.664,
+    "lon": 158.453,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Coral Sea 1 - 1285km ENE of Townsville"
+  },
+  {
+    "id": "55015",
+    "lat": -46.956,
+    "lon": 160.343,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "TASMAN SEA 1 - 1110km ESE of Hobart"
+  },
+  {
+    "id": "55023",
+    "lat": -14.715,
+    "lon": 153.537,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Coral Sea 2 - 870km NE of Townsville"
+  },
+  {
+    "id": "55042",
+    "lat": -44.79,
+    "lon": 161.7,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Tasman Sea 2 - 1175km ESE of Hobart"
+  },
+  {
+    "id": "56001",
+    "lat": -14.046,
+    "lon": 110.028,
+    "type": "dart",
+    "met": false,
+    "dart": false,
+    "name": "Indian Ocean 1 - 1025km NW of Dampier"
+  },
+  {
+    "id": "56003",
+    "lat": -15.019,
+    "lon": 118.073,
+    "type": "dart",
+    "met": false,
+    "dart": true,
+    "name": "Indian Ocean 2 - 630km NNE of Dampier"
+  },
+  {
+    "id": "61001",
+    "lat": 43.4,
+    "lon": 7.8,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Nice Buoy"
+  },
+  {
+    "id": "61002",
+    "lat": 42.102,
+    "lon": 4.703,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lion Buoy"
+  },
+  {
+    "id": "62001",
+    "lat": 45.23,
+    "lon": -5.0,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Gascogne Buoy"
+  },
+  {
+    "id": "62027",
+    "lat": 49.082,
+    "lon": -2.218,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Jersey Buoy, English Channel - 5 nm south of Jersey, UK"
+  },
+  {
+    "id": "62029",
+    "lat": 48.72,
+    "lon": -12.43,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "K1 Buoy"
+  },
+  {
+    "id": "62030",
+    "lat": 50.25,
+    "lon": -4.217,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "L4 Buoy"
+  },
+  {
+    "id": "62050",
+    "lat": 50.0,
+    "lon": -4.4,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "E1"
+  },
+  {
+    "id": "62081",
+    "lat": 51.0,
+    "lon": -13.55,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "K2 Buoy"
+  },
+  {
+    "id": "62095",
+    "lat": 53.04,
+    "lon": -15.53,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "M6 - West Coast"
+  },
+  {
+    "id": "62103",
+    "lat": 49.9,
+    "lon": -2.9,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Channel Lightship"
+  },
+  {
+    "id": "62105",
+    "lat": 55.41,
+    "lon": -11.81,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "K4 Buoy"
+  },
+  {
+    "id": "62107",
+    "lat": 50.102,
+    "lon": -6.1,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Sevenstones Lightship"
+  },
+  {
+    "id": "62114",
+    "lat": 58.3,
+    "lon": 0.0,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Tartan "
+  },
+  {
+    "id": "62121",
+    "lat": 53.5,
+    "lon": 2.7,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Carrack AWS"
+  },
+  {
+    "id": "62124",
+    "lat": 53.6,
+    "lon": -3.6,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Conwy"
+  },
+  {
+    "id": "62127",
+    "lat": 54.0,
+    "lon": 0.7,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Cleeton AWS"
+  },
+  {
+    "id": "62130",
+    "lat": 58.7,
+    "lon": 1.3,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Brae A"
+  },
+  {
+    "id": "62135",
+    "lat": 54.2,
+    "lon": 1.6,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Trent"
+  },
+  {
+    "id": "62142",
+    "lat": 53.0,
+    "lon": 2.101,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "North Sea"
+  },
+  {
+    "id": "62144",
+    "lat": 53.4,
+    "lon": 1.7,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Clipper AWS"
+  },
+  {
+    "id": "62145",
+    "lat": 53.102,
+    "lon": 2.8,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "North Sea"
+  },
+  {
+    "id": "62146",
+    "lat": 57.2,
+    "lon": 2.1,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Lomond AWS"
+  },
+  {
+    "id": "62147",
+    "lat": 55.7,
+    "lon": 4.7,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Galaxy 111"
+  },
+  {
+    "id": "62148",
+    "lat": 53.6,
+    "lon": 1.5,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Barque AWS"
+  },
+  {
+    "id": "62149",
+    "lat": 53.7,
+    "lon": 1.1,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "West Sole "
+  },
+  {
+    "id": "62150",
+    "lat": 53.6,
+    "lon": 0.7,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Amethyst AWS"
+  },
+  {
+    "id": "62163",
+    "lat": 47.55,
+    "lon": -8.47,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Brittany Buoy"
+  },
+  {
+    "id": "62164",
+    "lat": 57.2,
+    "lon": 0.8,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Anasuria AWS"
+  },
+  {
+    "id": "62165",
+    "lat": 54.0,
+    "lon": 1.1,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Ravenspurn North AWS"
+  },
+  {
+    "id": "62166",
+    "lat": 53.0,
+    "lon": 2.5,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Thames"
+  },
+  {
+    "id": "62170",
+    "lat": 51.24,
+    "lon": 2.0,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "F3 Light Vessel"
+  },
+  {
+    "id": "62304",
+    "lat": 51.102,
+    "lon": 1.8,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Sandettie Lightship"
+  },
+  {
+    "id": "62305",
+    "lat": 50.4,
+    "lon": 0.0,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Greenwich Lightship"
+  },
+  {
+    "id": "62442",
+    "lat": 49.0,
+    "lon": -16.5,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Pap"
+  },
+  {
+    "id": "63105",
+    "lat": 61.0,
+    "lon": 1.692,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Brent "
+  },
+  {
+    "id": "63110",
+    "lat": 59.5,
+    "lon": 1.5,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Beryl A AWS"
+  },
+  {
+    "id": "63112",
+    "lat": 61.1,
+    "lon": 1.0,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Cormorant AWS"
+  },
+  {
+    "id": "63113",
+    "lat": 61.0,
+    "lon": 1.708,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Brent "
+  },
+  {
+    "id": "63115",
+    "lat": 61.6,
+    "lon": 1.3,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Magnus AWS"
+  },
+  {
+    "id": "63117",
+    "lat": 61.4,
+    "lon": 1.1,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Eider AWS"
+  },
+  {
+    "id": "64045",
+    "lat": 59.15,
+    "lon": -11.79,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "K5 Buoy"
+  },
+  {
+    "id": "64046",
+    "lat": 60.483,
+    "lon": -4.167,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "K7 Buoy"
+  },
+  {
+    "id": "abya2",
+    "lat": 58.381,
+    "lon": -134.646,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Auke Bay Lab Dock, AK"
+  },
+  {
+    "id": "acfs1",
+    "lat": 32.664,
+    "lon": -80.413,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Grove Plantation, ACE Basin Reserve, SC"
+  },
+  {
+    "id": "acqs1",
+    "lat": 32.523,
+    "lon": -80.357,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "St. Pierre, ACE Basin Reserve, SC"
+  },
+  {
+    "id": "acxs1",
+    "lat": 32.559,
+    "lon": -80.454,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Bennett's Point, ACE Basin Reserve, SC"
+  },
+  {
+    "id": "adbf1",
+    "lat": 29.675,
+    "lon": -85.058,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Dry Bar, Apalachicola Reserve, FL"
+  },
+  {
+    "id": "agmw3",
+    "lat": 44.608,
+    "lon": -87.433,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Algoma City Marina, WI"
+  },
+  {
+    "id": "ajxa2",
+    "lat": 58.287,
+    "lon": -134.398,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Juneau AJ Dock, AK"
+  },
+  {
+    "id": "akxa2",
+    "lat": 54.132,
+    "lon": -165.782,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Akutan, AK"
+  },
+  {
+    "id": "anmn6",
+    "lat": 42.018,
+    "lon": -73.917,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Field Station, Hudson River Reserve, NY"
+  },
+  {
+    "id": "anpt2",
+    "lat": 27.837,
+    "lon": -97.039,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8775241 - Aransas, Aransas Pass, TX"
+  },
+  {
+    "id": "anrn6",
+    "lat": 42.027,
+    "lon": -73.926,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Tivoli South Bay, Hudson River Reserve, NY"
+  },
+  {
+    "id": "apma2",
+    "lat": 61.238,
+    "lon": -149.887,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Anchorage Port, AK"
+  },
+  {
+    "id": "apnm4",
+    "lat": 45.06,
+    "lon": -83.424,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Alpena Harbor Light, Alpena, MI"
+  },
+  {
+    "id": "apqf1",
+    "lat": 29.786,
+    "lon": -84.875,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "East Bay Bottom, Apalachicola Reserve, FL"
+  },
+  {
+    "id": "apxa2",
+    "lat": 59.77,
+    "lon": -151.868,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Anchor Point, Kachemak Bay Reserve, AK"
+  },
+  {
+    "id": "apxf1",
+    "lat": 29.769,
+    "lon": -84.881,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "East Bay, Apalachicola Reserve, FL"
+  },
+  {
+    "id": "arop4",
+    "lat": 18.48,
+    "lon": -66.702,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "9757809 - Arecibo, PR"
+  },
+  {
+    "id": "arpf1",
+    "lat": 28.433,
+    "lon": -82.667,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "APK - Aripeka, FL"
+  },
+  {
+    "id": "asbo1",
+    "lat": 41.918,
+    "lon": -80.796,
+    "type": "other",
+    "met": true,
+    "dart": false,
+    "name": "Ashtabula Lighthouse"
+  },
+  {
+    "id": "awrt2",
+    "lat": 28.227,
+    "lon": -96.796,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8774230 - Aransas Wildlife Refuge, TX"
+  },
+  {
+    "id": "babt2",
+    "lat": 27.297,
+    "lon": -97.405,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8776604 - Baffin Bay, TX"
+  },
+  {
+    "id": "barn6",
+    "lat": 42.345,
+    "lon": -79.595,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Barcelona Harbor, NY"
+  },
+  {
+    "id": "bbnf1",
+    "lat": 25.601,
+    "lon": -80.306,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "BBCW8"
+  },
+  {
+    "id": "bbsf1",
+    "lat": 25.472,
+    "lon": -80.349,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "BBCW10"
+  },
+  {
+    "id": "bdvf1",
+    "lat": 25.478,
+    "lon": -80.989,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Broad River, FL"
+  },
+  {
+    "id": "bdxc1",
+    "lat": 38.317,
+    "lon": -123.071,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bodega, CA"
+  },
+  {
+    "id": "beis1",
+    "lat": 32.504,
+    "lon": -80.325,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Edisto Island, ACE Basin Reserve, SC"
+  },
+  {
+    "id": "bexa2",
+    "lat": 60.791,
+    "lon": -161.749,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Bethel, AK"
+  },
+  {
+    "id": "bgcf1",
+    "lat": 26.404,
+    "lon": -81.881,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "BCP - Big Carlos Pass, FL"
+  },
+  {
+    "id": "bgxn3",
+    "lat": 43.059,
+    "lon": -70.83,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Greenland, Great Bay Reserve, NH"
+  },
+  {
+    "id": "bhri3",
+    "lat": 41.646,
+    "lon": -87.147,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Burns Harbor, IN"
+  },
+  {
+    "id": "bigm4",
+    "lat": 46.827,
+    "lon": -87.727,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Big Bay, MI"
+  },
+  {
+    "id": "bilw3",
+    "lat": 46.722,
+    "lon": -92.064,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Barker's Island, Lake Superior Reserve, WI"
+  },
+  {
+    "id": "bkyf1",
+    "lat": 25.119,
+    "lon": -80.834,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Buoy Key, FL"
+  },
+  {
+    "id": "blta2",
+    "lat": 58.455,
+    "lon": -135.889,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bartlett Cove AK"
+  },
+  {
+    "id": "bnkf1",
+    "lat": 25.087,
+    "lon": -80.519,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Butternut Key, FL"
+  },
+  {
+    "id": "bobf1",
+    "lat": 25.027,
+    "lon": -80.681,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Bob Allen, FL"
+  },
+  {
+    "id": "brim2",
+    "lat": 38.781,
+    "lon": -76.714,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Railroad, Chesapeake Bay Reserve, MD"
+  },
+  {
+    "id": "bsbm4",
+    "lat": 44.055,
+    "lon": -86.514,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Big Sable Point, MI"
+  },
+  {
+    "id": "bsca1",
+    "lat": 30.329,
+    "lon": -87.829,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bon Secour, AL"
+  },
+  {
+    "id": "bskf1",
+    "lat": 25.266,
+    "lon": -81.162,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Big Sable Creek, FL"
+  },
+  {
+    "id": "bslm2",
+    "lat": 38.781,
+    "lon": -76.708,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Jug Bay, Chesapeake Bay Reserve, MD"
+  },
+  {
+    "id": "bthd1",
+    "lat": 38.537,
+    "lon": -75.046,
+    "type": "other",
+    "met": false,
+    "dart": false,
+    "name": "Bethany Beach, DE"
+  },
+  {
+    "id": "bvqw1",
+    "lat": 48.496,
+    "lon": -122.501,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bayview Channel, Padilla Bay Reserve, WA"
+  },
+  {
+    "id": "bwsf1",
+    "lat": 25.178,
+    "lon": -80.438,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Blackwater Sound, FL"
+  },
+  {
+    "id": "bzst2",
+    "lat": 26.067,
+    "lon": -97.155,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8779749 - SPI Brazos Santiago, TX "
+  },
+  {
+    "id": "canf1",
+    "lat": 25.422,
+    "lon": -80.942,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cane Patch, FL"
+  },
+  {
+    "id": "cblo1",
+    "lat": 41.981,
+    "lon": -80.556,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Conneaut Breakwater Light, OH"
+  },
+  {
+    "id": "cbrw3",
+    "lat": 45.198,
+    "lon": -87.36,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Chambers Island, WI"
+  },
+  {
+    "id": "cdea2",
+    "lat": 56.001,
+    "lon": -134.136,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cape Decision, AK"
+  },
+  {
+    "id": "cdxa2",
+    "lat": 56.001,
+    "lon": -134.136,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Cape Decision MXAK, AK"
+  },
+  {
+    "id": "cgcl1",
+    "lat": 28.791,
+    "lon": -89.056,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Cognac"
+  },
+  {
+    "id": "chds1",
+    "lat": 33.661,
+    "lon": -82.199,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Strom Thurmond Dam, SC"
+  },
+  {
+    "id": "chii2",
+    "lat": 41.916,
+    "lon": -87.572,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Harrison-Dever Crib, Chicago, IL"
+  },
+  {
+    "id": "chqo3",
+    "lat": 43.282,
+    "lon": -124.32,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Winchester Arm, South Slough Reserve, OR"
+  },
+  {
+    "id": "clbf1",
+    "lat": 27.736,
+    "lon": -82.686,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Clam Bayou, FL"
+  },
+  {
+    "id": "clsm4",
+    "lat": 42.471,
+    "lon": -82.877,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "St. Clair Shores, MI"
+  },
+  {
+    "id": "cmln3",
+    "lat": 43.07,
+    "lon": -70.7,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Coastal Marine Lab, New Castle, NH"
+  },
+  {
+    "id": "cmpo1",
+    "lat": 41.547,
+    "lon": -83.015,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Camp Perry, OH"
+  },
+  {
+    "id": "cnbf1",
+    "lat": 25.702,
+    "lon": -81.186,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cannon Bay, FL"
+  },
+  {
+    "id": "cnii2",
+    "lat": 41.856,
+    "lon": -87.609,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Northerly Isle, IL"
+  },
+  {
+    "id": "coxa2",
+    "lat": 60.542,
+    "lon": -145.766,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cordova, AK"
+  },
+  {
+    "id": "cpsa2",
+    "lat": 56.397,
+    "lon": -160.142,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cape Seniavin, AK"
+  },
+  {
+    "id": "cpxa2",
+    "lat": 53.843,
+    "lon": -166.583,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Captains Bay"
+  },
+  {
+    "id": "cpxc1",
+    "lat": 35.17,
+    "lon": -120.741,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cal Poly Pier, CA"
+  },
+  {
+    "id": "cquc1",
+    "lat": 38.066,
+    "lon": -122.23,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Carquinez, CA"
+  },
+  {
+    "id": "crga2",
+    "lat": 55.474,
+    "lon": -133.136,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Craig, AK"
+  },
+  {
+    "id": "crta1",
+    "lat": 30.308,
+    "lon": -88.14,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Cedar Point, AL"
+  },
+  {
+    "id": "cspa2",
+    "lat": 58.199,
+    "lon": -136.64,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cape Spencer, AK"
+  },
+  {
+    "id": "csxa2",
+    "lat": 58.199,
+    "lon": -136.641,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cape Spencer WX"
+  },
+  {
+    "id": "cvqv2",
+    "lat": 37.571,
+    "lon": -76.884,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Sweethall Pier, Chesapeake Bay Reserve, VA"
+  },
+  {
+    "id": "cwaf1",
+    "lat": 25.297,
+    "lon": -81.013,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Clear Water Pass, FL "
+  },
+  {
+    "id": "cwci",
+    "lat": 47.334,
+    "lon": -85.833,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Caribou Island"
+  },
+  {
+    "id": "cwqo3",
+    "lat": 43.338,
+    "lon": -124.321,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Charleston Bridge, South Slough Reserve, OR"
+  },
+  {
+    "id": "cwqt2",
+    "lat": 28.132,
+    "lon": -97.034,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Copano Bay East, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "cwwt2",
+    "lat": 28.084,
+    "lon": -97.201,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Copano Bay West, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "cxhn6",
+    "lat": 42.353,
+    "lon": -73.795,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Coxsackie, Hudson River (8518979)"
+  },
+  {
+    "id": "cygm4",
+    "lat": 45.658,
+    "lon": -84.464,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cheboygan Marina, MI"
+  },
+  {
+    "id": "dbqs1",
+    "lat": 33.36,
+    "lon": -79.167,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Debidue Creek, North Inlet-Winyah Bay, SC"
+  },
+  {
+    "id": "dcxa2",
+    "lat": 58.351,
+    "lon": -154.127,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Devils Cove"
+  },
+  {
+    "id": "dhxa2",
+    "lat": 70.222,
+    "lon": -148.419,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Deadhorse, AK"
+  },
+  {
+    "id": "dkkf1",
+    "lat": 25.18,
+    "lon": -80.49,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Duck Key, FL"
+  },
+  {
+    "id": "dpha1",
+    "lat": 30.251,
+    "lon": -88.078,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Dauphin Island Sea Lab, AL"
+  },
+  {
+    "id": "dpla2",
+    "lat": 53.884,
+    "lon": -166.531,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Dutch Harbor APL, AK"
+  },
+  {
+    "id": "dpoa2",
+    "lat": 53.903,
+    "lon": -166.528,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Dutch Harbor Port Office, AK"
+  },
+  {
+    "id": "dpxa2",
+    "lat": 53.889,
+    "lon": -166.542,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Dutch Harbor Pilot Station, AK"
+  },
+  {
+    "id": "drsd1",
+    "lat": 39.089,
+    "lon": -75.437,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Saint Jones River, Delaware Reserve, DE"
+  },
+  {
+    "id": "eazc1",
+    "lat": 36.846,
+    "lon": -121.754,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Azevedo Pond, Elkhorn Slough Reserve, CA"
+  },
+  {
+    "id": "ehsc1",
+    "lat": 36.835,
+    "lon": -121.738,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "North Marsh, Elkhorn Slough Reserve, CA"
+  },
+  {
+    "id": "elqc1",
+    "lat": 36.818,
+    "lon": -121.739,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "South Marsh, Elkhorn Slough Reserve, CA"
+  },
+  {
+    "id": "elxa2",
+    "lat": 59.798,
+    "lon": -144.6,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Cape St. Elias"
+  },
+  {
+    "id": "elxc1",
+    "lat": 36.815,
+    "lon": -121.738,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Caspian Weather Station, Elkhorn Slough Reserve, CA"
+  },
+  {
+    "id": "emat2",
+    "lat": 28.71,
+    "lon": -95.914,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8773146 - Matagorda City, TX"
+  },
+  {
+    "id": "eptt2",
+    "lat": 29.481,
+    "lon": -94.917,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8771013 - Eagle Point, TX"
+  },
+  {
+    "id": "eroa2",
+    "lat": 58.971,
+    "lon": -135.221,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Eldred Rock, AK"
+  },
+  {
+    "id": "erxa2",
+    "lat": 58.971,
+    "lon": -135.221,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Eldred Rock MXAK, AK"
+  },
+  {
+    "id": "evmc1",
+    "lat": 36.811,
+    "lon": -121.779,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Vierra Mouth, Elkhorn Slough Reserve, CA"
+  },
+  {
+    "id": "fffc1",
+    "lat": 38.195,
+    "lon": -122.033,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "First Mallard, San Francisco Bay Reserve, CA"
+  },
+  {
+    "id": "fhpf1",
+    "lat": 28.153,
+    "lon": -82.801,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "FHP - Fred Howard Park, FL"
+  },
+  {
+    "id": "flqn6",
+    "lat": 42.354,
+    "lon": -73.789,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Ferry Landing, Hudson River Reserve, NY"
+  },
+  {
+    "id": "fmns1",
+    "lat": 32.753,
+    "lon": -79.899,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Fort Johnson, ACE Basin Reserve, SC"
+  },
+  {
+    "id": "fptm4",
+    "lat": 45.619,
+    "lon": -86.66,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Fairport, MI"
+  },
+  {
+    "id": "fpxc1",
+    "lat": 37.807,
+    "lon": -122.466,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Fort Point, CA"
+  },
+  {
+    "id": "frdp4",
+    "lat": 18.335,
+    "lon": -65.631,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "9753216 - Fajardo, PR"
+  },
+  {
+    "id": "frfn7",
+    "lat": 36.19,
+    "lon": -75.739,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "USACE-CHL Field Research Facility, Duck, NC"
+  },
+  {
+    "id": "fsti2",
+    "lat": 41.976,
+    "lon": -87.648,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Foster Ave., Chicago, IL"
+  },
+  {
+    "id": "gbcm6",
+    "lat": 30.384,
+    "lon": -88.436,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bayou Cumbest, Grand Bay Reserve, MS"
+  },
+  {
+    "id": "gbhm6",
+    "lat": 30.418,
+    "lon": -88.405,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bayou Heron, Grand Bay Reserve, MS"
+  },
+  {
+    "id": "gbif1",
+    "lat": 25.378,
+    "lon": -81.029,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Gunboat Island, FL"
+  },
+  {
+    "id": "gbqn3",
+    "lat": 43.08,
+    "lon": -70.934,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lamprey River, Great Bay Reserve, NH"
+  },
+  {
+    "id": "gbtf1",
+    "lat": 25.167,
+    "lon": -80.801,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Garfield Bight, FL"
+  },
+  {
+    "id": "gbxa2",
+    "lat": 63.777,
+    "lon": -171.715,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Gambell, AK"
+  },
+  {
+    "id": "gdqm6",
+    "lat": 30.357,
+    "lon": -88.463,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bangs Lake, Grand Bay Reserve, MS"
+  },
+  {
+    "id": "gdxm6",
+    "lat": 30.359,
+    "lon": -88.42,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Crooked Bayou, Grand Bay Reserve, MS"
+  },
+  {
+    "id": "gelo1",
+    "lat": 41.859,
+    "lon": -80.975,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Geneva on the Lake Light, OH"
+  },
+  {
+    "id": "gexa2",
+    "lat": 58.213,
+    "lon": -136.381,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "George Island, Alaska"
+  },
+  {
+    "id": "gggc1",
+    "lat": 38.016,
+    "lon": -122.509,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Gallinas Creek, San Francisco Bay Reserve, CA"
+  },
+  {
+    "id": "gixa2",
+    "lat": 55.446,
+    "lon": -131.881,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Guard Island, AK"
+  },
+  {
+    "id": "gkyf1",
+    "lat": 24.627,
+    "lon": -82.872,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Garden Key, FL"
+  },
+  {
+    "id": "gpxa2",
+    "lat": 58.062,
+    "lon": -134.051,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Grave Point, AK"
+  },
+  {
+    "id": "grim4",
+    "lat": 46.721,
+    "lon": -87.412,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Granite Island, MI"
+  },
+  {
+    "id": "grmm4",
+    "lat": 46.684,
+    "lon": -85.972,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Grand Marais, MI"
+  },
+  {
+    "id": "grrt2",
+    "lat": 29.302,
+    "lon": -94.896,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8771486 - Galveston RR Bridge, TX"
+  },
+  {
+    "id": "gslm4",
+    "lat": 44.018,
+    "lon": -83.537,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Gravelly Shoal Light, MI"
+  },
+  {
+    "id": "gtlm4",
+    "lat": 45.211,
+    "lon": -85.55,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Grand Traverse Light, MI"
+  },
+  {
+    "id": "gtqf1",
+    "lat": 29.667,
+    "lon": -81.257,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Pellicer Creek, Guan Tolomato Matanzas Reserve, FL"
+  },
+  {
+    "id": "gtrm4",
+    "lat": 47.179,
+    "lon": -88.241,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Superior Grand Traverse Bay, MI"
+  },
+  {
+    "id": "gtxf1",
+    "lat": 29.658,
+    "lon": -81.233,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Pellicer Creek, Guana Tolomato Matanzas Reserve, FL"
+  },
+  {
+    "id": "guxa2",
+    "lat": 58.408,
+    "lon": -135.726,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Gustavus Dock, AK"
+  },
+  {
+    "id": "haxa2",
+    "lat": 59.234,
+    "lon": -135.442,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Haines Harbor, AK"
+  },
+  {
+    "id": "hbmn6",
+    "lat": 41.314,
+    "lon": -73.985,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Bear Mountain, Hudson River Reserve, NY"
+  },
+  {
+    "id": "hbxc1",
+    "lat": 40.777,
+    "lon": -124.197,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Humboldt, CA"
+  },
+  {
+    "id": "hcef1",
+    "lat": 25.254,
+    "lon": -80.444,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Highway Creek, FL"
+  },
+  {
+    "id": "hhlo1",
+    "lat": 41.401,
+    "lon": -82.545,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Huron Harbor Light, OH"
+  },
+  {
+    "id": "hist2",
+    "lat": 29.595,
+    "lon": -94.39,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8770808 - High Island, TX"
+  },
+  {
+    "id": "hmra2",
+    "lat": 59.601,
+    "lon": -151.41,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Homer, Kachemak Bay Reserve, AK"
+  },
+  {
+    "id": "hmsa2",
+    "lat": 59.602,
+    "lon": -151.417,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Homer Spit, AK"
+  },
+  {
+    "id": "href1",
+    "lat": 25.424,
+    "lon": -81.06,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Harney River, FL"
+  },
+  {
+    "id": "hrrh1",
+    "lat": 21.431,
+    "lon": -157.815,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Lono Circle, He'eia Reserve, HI"
+  },
+  {
+    "id": "huqn6",
+    "lat": 42.036,
+    "lon": -73.925,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Tivoli North, Hudson River Reserve, NY"
+  },
+  {
+    "id": "hwwh1",
+    "lat": 21.438,
+    "lon": -157.811,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Wai 2, He'eia Reserve, HI"
+  },
+  {
+    "id": "icya2",
+    "lat": 59.923,
+    "lon": -141.359,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Icy Bay, AK"
+  },
+  {
+    "id": "imgp4",
+    "lat": 17.969,
+    "lon": -67.044,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Isla Magueyes, Lajas, PR"
+  },
+  {
+    "id": "irdt2",
+    "lat": 27.48,
+    "lon": -97.322,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8776139 - South Bird Island, TX"
+  },
+  {
+    "id": "jaki2",
+    "lat": 41.781,
+    "lon": -87.573,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "63rd St., Chicago, IL"
+  },
+  {
+    "id": "jbyf1",
+    "lat": 25.224,
+    "lon": -80.541,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Joe Bay, FL"
+  },
+  {
+    "id": "jcqn4",
+    "lat": 39.548,
+    "lon": -74.461,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Chestnut Neck, Jacques Cousteau Reserve, NJ"
+  },
+  {
+    "id": "jcrn4",
+    "lat": 39.535,
+    "lon": -74.464,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Nacote Creek, Jacques Cousteau Reserve, NJ"
+  },
+  {
+    "id": "jctn4",
+    "lat": 39.508,
+    "lon": -74.338,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Buoy 126, Jacques Cousteau Reserve, NJ"
+  },
+  {
+    "id": "jkyf1",
+    "lat": 25.053,
+    "lon": -80.904,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Johnson Key, FL"
+  },
+  {
+    "id": "jlxa2",
+    "lat": 58.298,
+    "lon": -134.405,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Juneau Library, AK"
+  },
+  {
+    "id": "jmla2",
+    "lat": 58.286,
+    "lon": -134.39,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Juneau AML Dock"
+  },
+  {
+    "id": "jnga2",
+    "lat": 58.291,
+    "lon": -134.394,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Juneau ANG Dock, AK"
+  },
+  {
+    "id": "jobp4",
+    "lat": 17.944,
+    "lon": -66.238,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Station 9, Jobos Bay Reserve, PR"
+  },
+  {
+    "id": "joqp4",
+    "lat": 17.93,
+    "lon": -66.211,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Station 20, Jobos Bay Reserve, PR"
+  },
+  {
+    "id": "joxp4",
+    "lat": 17.956,
+    "lon": -66.223,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Jobos Bay Weather, Jobos Bay Reserve, PR"
+  },
+  {
+    "id": "kata1",
+    "lat": 30.258,
+    "lon": -88.213,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Katrina Cut, AL"
+  },
+  {
+    "id": "kbbf",
+    "lat": 28.058,
+    "lon": -95.872,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Brazos 133B (Apache Corp)"
+  },
+  {
+    "id": "kbqx",
+    "lat": 28.314,
+    "lon": -95.62,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Brazos 538 (Transco)"
+  },
+  {
+    "id": "kcha2",
+    "lat": 59.602,
+    "lon": -151.409,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Homer Dolphin Deep, Kachemak Bay Reserve, AK"
+  },
+  {
+    "id": "kcvw",
+    "lat": 29.784,
+    "lon": -93.3,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Cameron, LA (PHI)"
+  },
+  {
+    "id": "kcxa2",
+    "lat": 55.057,
+    "lon": -162.326,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "King Cove"
+  },
+  {
+    "id": "kdlp",
+    "lat": 29.121,
+    "lon": -89.547,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "West Delta 27A (AngloSuisse Offshore Partners)"
+  },
+  {
+    "id": "kehc",
+    "lat": 28.429,
+    "lon": -92.878,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "East Cameron 278B (Apache Corp)"
+  },
+  {
+    "id": "keir",
+    "lat": 28.634,
+    "lon": -91.489,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Eugene Island 215 (McMoRan Oil & Gas)"
+  },
+  {
+    "id": "kemk",
+    "lat": 27.819,
+    "lon": -94.323,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "East Breaks 165 (SandRidge Energy)"
+  },
+  {
+    "id": "kexa2",
+    "lat": 55.352,
+    "lon": -131.684,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Ketchikan Harbor, AK"
+  },
+  {
+    "id": "kgna",
+    "lat": 47.745,
+    "lon": -90.346,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Bay of Grand Marais, MN"
+  },
+  {
+    "id": "kgvw",
+    "lat": 29.13,
+    "lon": -94.55,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Galveston 209A (Arena Offshore)"
+  },
+  {
+    "id": "kgvx",
+    "lat": 28.577,
+    "lon": -94.976,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Galveston 424C (Nippon Oil Exploration)"
+  },
+  {
+    "id": "kgxa2",
+    "lat": 57.777,
+    "lon": -152.425,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Kodiak Gull Island, AK"
+  },
+  {
+    "id": "khqi",
+    "lat": 27.934,
+    "lon": -93.669,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "High Island 376B (Apache)"
+  },
+  {
+    "id": "kmdj",
+    "lat": 28.643,
+    "lon": -89.794,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Mississippi Canyon 311A (Apache Corp)"
+  },
+  {
+    "id": "kmis",
+    "lat": 29.296,
+    "lon": -88.842,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "MP 140B AWOS (Apache Corp)"
+  },
+  {
+    "id": "kmxa2",
+    "lat": 57.782,
+    "lon": -152.439,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Kodiak Matson Crane, AK"
+  },
+  {
+    "id": "kmzg",
+    "lat": 27.727,
+    "lon": -96.191,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Mustang Island A85A (Apache Corp)"
+  },
+  {
+    "id": "knsw3",
+    "lat": 42.589,
+    "lon": -87.809,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Kenosha Light, Kenosha, WI"
+  },
+  {
+    "id": "knxa2",
+    "lat": 60.552,
+    "lon": -151.274,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Kenai, AK"
+  },
+  {
+    "id": "koza2",
+    "lat": 66.901,
+    "lon": -162.589,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "KOTZEBUE MXAK, AK"
+  },
+  {
+    "id": "kp53",
+    "lat": 46.417,
+    "lon": -86.65,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Munising Lake Shore, MI"
+  },
+  {
+    "id": "kp58",
+    "lat": 44.017,
+    "lon": -82.8,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Port Hope, MI"
+  },
+  {
+    "id": "kp59",
+    "lat": 47.467,
+    "lon": -87.883,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Copper Harbor, MI"
+  },
+  {
+    "id": "kscf",
+    "lat": 29.116,
+    "lon": -91.871,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "South Marsh 268A (Apache Corp)"
+  },
+  {
+    "id": "kspr",
+    "lat": 28.599,
+    "lon": -91.206,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Ship Shoal 178 (Apache Corp)"
+  },
+  {
+    "id": "ksqe",
+    "lat": 28.083,
+    "lon": -90.819,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Ship Shoal 354 (Fieldwood Energy)"
+  },
+  {
+    "id": "kvbs",
+    "lat": 29.478,
+    "lon": -93.638,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Sabine Pass 13B (Nippon Oil Exploration)"
+  },
+  {
+    "id": "kvky",
+    "lat": 29.248,
+    "lon": -88.441,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "Main Pass 289C (Apache Corp.)"
+  },
+  {
+    "id": "kxih",
+    "lat": 29.18,
+    "lon": -94.521,
+    "type": "oilrig",
+    "met": false,
+    "dart": false,
+    "name": "High Island 179A AWOS (Apache Corp)"
+  },
+  {
+    "id": "kxpy",
+    "lat": 29.123,
+    "lon": -90.202,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Port Fourchon Heliport (Era Helicopters)"
+  },
+  {
+    "id": "lbrf1",
+    "lat": 25.484,
+    "lon": -81.133,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Broad River Lower, FL"
+  },
+  {
+    "id": "lbsf1",
+    "lat": 25.214,
+    "lon": -80.432,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Little Blackwater, FL"
+  },
+  {
+    "id": "lcna2",
+    "lat": 56.058,
+    "lon": -132.69,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Lincoln Island, AK"
+  },
+  {
+    "id": "ldlc3",
+    "lat": 41.306,
+    "lon": -72.077,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "New London Ledge Light, New London Harbor, CT"
+  },
+  {
+    "id": "lixa2",
+    "lat": 58.54,
+    "lon": -135.047,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Little Island, AK"
+  },
+  {
+    "id": "ljpc1",
+    "lat": 32.867,
+    "lon": -117.257,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "La Jolla, CA (073)"
+  },
+  {
+    "id": "lmbv4",
+    "lat": 19.594,
+    "lon": -96.379,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "La Mancha Beach, Mexico"
+  },
+  {
+    "id": "lmdf1",
+    "lat": 25.176,
+    "lon": -80.633,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Little Madeira, FL"
+  },
+  {
+    "id": "lmfs1",
+    "lat": 34.107,
+    "lon": -81.271,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Lake Murray SC"
+  },
+  {
+    "id": "lmrf1",
+    "lat": 25.556,
+    "lon": -81.169,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Lostmans River, FL"
+  },
+  {
+    "id": "lmss1",
+    "lat": 33.552,
+    "lon": -80.501,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lake Marion, SC"
+  },
+  {
+    "id": "lopl1",
+    "lat": 28.885,
+    "lon": -90.025,
+    "type": "oilrig",
+    "met": true,
+    "dart": false,
+    "name": "Louisiana Offshore Oil Port, LA"
+  },
+  {
+    "id": "loro1",
+    "lat": 41.481,
+    "lon": -82.195,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lorain Harbor, OH"
+  },
+  {
+    "id": "lpwa2",
+    "lat": 56.388,
+    "lon": -134.637,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Little Port Walter, AK"
+  },
+  {
+    "id": "lrif1",
+    "lat": 25.284,
+    "lon": -80.894,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Lane River, FL "
+  },
+  {
+    "id": "lrkf1",
+    "lat": 24.982,
+    "lon": -80.826,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Little Rabbit Key, FL"
+  },
+  {
+    "id": "lsnf1",
+    "lat": 25.235,
+    "lon": -80.457,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Long Sound, FL"
+  },
+  {
+    "id": "ltqm2",
+    "lat": 39.451,
+    "lon": -76.275,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Otter Point Creek, Chesapeake Bay Reserve, MD"
+  },
+  {
+    "id": "luit2",
+    "lat": 29.076,
+    "lon": -95.122,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8771972 - San Luis Pass, TX"
+  },
+  {
+    "id": "luml1",
+    "lat": 29.255,
+    "lon": -90.664,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "LUMCON Marine Center, LA"
+  },
+  {
+    "id": "maqt2",
+    "lat": 27.98,
+    "lon": -97.029,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Aransas Bay, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "maxt2",
+    "lat": 28.132,
+    "lon": -97.034,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Copano East, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "mbin7",
+    "lat": 34.091,
+    "lon": -77.868,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Masonboro Island, NC (MSNB_S)"
+  },
+  {
+    "id": "mbla1",
+    "lat": 30.437,
+    "lon": -88.011,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Middle Bay Lighthouse, AL"
+  },
+  {
+    "id": "mbnn7",
+    "lat": 34.171,
+    "lon": -77.824,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Masonboro Island, NC (MSNB_N)"
+  },
+  {
+    "id": "mbxc1",
+    "lat": 35.371,
+    "lon": -120.859,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Morro Bay - BM1 T-Pier, CA"
+  },
+  {
+    "id": "mcyi3",
+    "lat": 41.729,
+    "lon": -86.912,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Michigan City Harbor Entrance Light, Michigan City, IN"
+  },
+  {
+    "id": "mdkf1",
+    "lat": 25.289,
+    "lon": -80.396,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Middle Key, FL"
+  },
+  {
+    "id": "mdxa2",
+    "lat": 59.438,
+    "lon": -146.327,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Middleton Island, AK"
+  },
+  {
+    "id": "meem4",
+    "lat": 44.251,
+    "lon": -86.342,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Manistee Harbor, MI"
+  },
+  {
+    "id": "mgpt2",
+    "lat": 29.682,
+    "lon": -94.985,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8770613 - Morgans Point, TX"
+  },
+  {
+    "id": "mhpa1",
+    "lat": 30.667,
+    "lon": -87.936,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Meaher Park, AL"
+  },
+  {
+    "id": "mist2",
+    "lat": 27.838,
+    "lon": -97.05,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Ship Channel, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "mixa2",
+    "lat": 57.837,
+    "lon": -133.814,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Midway Island, AK"
+  },
+  {
+    "id": "mkgm4",
+    "lat": 43.228,
+    "lon": -86.339,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Muskegon CG Station, Muskegon, MI"
+  },
+  {
+    "id": "mlsc1",
+    "lat": 36.802,
+    "lon": -121.791,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Moss Landing, South Harbor, CA"
+  },
+  {
+    "id": "mlww3",
+    "lat": 43.005,
+    "lon": -87.884,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Port of Milwaukee"
+  },
+  {
+    "id": "mnbf1",
+    "lat": 25.239,
+    "lon": -80.422,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Manatee Bay, FL"
+  },
+  {
+    "id": "mqmt2",
+    "lat": 28.138,
+    "lon": -96.829,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Mesquite Bay, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "mrna2",
+    "lat": 58.198,
+    "lon": -134.257,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Marmion Island, AK"
+  },
+  {
+    "id": "mrya2",
+    "lat": 55.099,
+    "lon": -131.182,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Mary Island, AK"
+  },
+  {
+    "id": "mukf1",
+    "lat": 25.106,
+    "lon": -80.942,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Murray Key, FL"
+  },
+  {
+    "id": "mvxa2",
+    "lat": 58.364,
+    "lon": -134.606,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Mendenhall Valley, AK"
+  },
+  {
+    "id": "mwqt2",
+    "lat": 27.838,
+    "lon": -97.05,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Ship Channel, Mission-Aransas Reserve, TX"
+  },
+  {
+    "id": "mxxa2",
+    "lat": 58.301,
+    "lon": -134.425,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "MXAK Office, AK"
+  },
+  {
+    "id": "myxc1",
+    "lat": 36.605,
+    "lon": -121.889,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Monterrey, CA"
+  },
+  {
+    "id": "nabm4",
+    "lat": 46.087,
+    "lon": -85.444,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Naubinway, MI"
+  },
+  {
+    "id": "naqr1",
+    "lat": 41.578,
+    "lon": -71.321,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "T-Wharf Bottom, Narragansett Bay Reserve, RI"
+  },
+  {
+    "id": "naxr1",
+    "lat": 41.637,
+    "lon": -71.339,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Potters Cove, Narragansett Bay Reserve, RI"
+  },
+  {
+    "id": "nbba3",
+    "lat": 36.087,
+    "lon": -114.728,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Mead - North Boulder Basin"
+  },
+  {
+    "id": "ncht2",
+    "lat": 29.726,
+    "lon": -95.266,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8770777 - Manchester, TX "
+  },
+  {
+    "id": "niqs1",
+    "lat": 33.349,
+    "lon": -79.189,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Oyster Landing, North Inlet-Winyah Bay Reserve, SC"
+  },
+  {
+    "id": "niws1",
+    "lat": 33.349,
+    "lon": -79.189,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Oyster Landing, North Inlet-Winyah Bay Reserve, SC"
+  },
+  {
+    "id": "nkla2",
+    "lat": 52.972,
+    "lon": -168.855,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Nikolski White Alice"
+  },
+  {
+    "id": "nkxa2",
+    "lat": 58.255,
+    "lon": -134.945,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Naked Island, AK"
+  },
+  {
+    "id": "nlma3",
+    "lat": 35.458,
+    "lon": -114.666,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Mohave - North"
+  },
+  {
+    "id": "nlxa2",
+    "lat": 56.005,
+    "lon": -161.177,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Nelson Lagoon, AK"
+  },
+  {
+    "id": "nmxa2",
+    "lat": 64.494,
+    "lon": -165.44,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Nome, AK"
+  },
+  {
+    "id": "noqn7",
+    "lat": 34.156,
+    "lon": -77.85,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Research Creek, North Carolina Reserve, NC"
+  },
+  {
+    "id": "noxn7",
+    "lat": 34.155,
+    "lon": -77.851,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Research Creek, North Carolina Reserve, NC"
+  },
+  {
+    "id": "npdw3",
+    "lat": 45.291,
+    "lon": -86.977,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Northport Pier at Death's Door, WI"
+  },
+  {
+    "id": "npqc1",
+    "lat": 32.601,
+    "lon": -117.116,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "South Bay, Tijuana River Reserve, CA"
+  },
+  {
+    "id": "npqn6",
+    "lat": 41.832,
+    "lon": -73.942,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Norrie Point, Hudson River Reserve, NY"
+  },
+  {
+    "id": "npxn6",
+    "lat": 41.831,
+    "lon": -73.942,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Norrie Point, Hudson River Reserve, NY"
+  },
+  {
+    "id": "nrep1",
+    "lat": 42.258,
+    "lon": -79.792,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Northeast Marina, PA"
+  },
+  {
+    "id": "nrrf1",
+    "lat": 25.338,
+    "lon": -80.911,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "North River, FL"
+  },
+  {
+    "id": "nsxa2",
+    "lat": 60.74,
+    "lon": -151.311,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Nikiski, AK"
+  },
+  {
+    "id": "ocsm2",
+    "lat": 38.338,
+    "lon": -75.07,
+    "type": "other",
+    "met": false,
+    "dart": false,
+    "name": "Ocean City, MD"
+  },
+  {
+    "id": "oksi2",
+    "lat": 41.912,
+    "lon": -87.624,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Oak St., Chicago, IL"
+  },
+  {
+    "id": "olcn6",
+    "lat": 43.341,
+    "lon": -78.719,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Olcott Harbor, NY"
+  },
+  {
+    "id": "otnm4",
+    "lat": 46.87,
+    "lon": -89.33,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Ontonagon, MI"
+  },
+  {
+    "id": "owdo1",
+    "lat": 41.365,
+    "lon": -82.505,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Darrow Road, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "owmo1",
+    "lat": 41.247,
+    "lon": -82.454,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Western Reserve, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "owqo1",
+    "lat": 41.382,
+    "lon": -82.514,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lower Estuary, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "owso1",
+    "lat": 41.383,
+    "lon": -82.514,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "State Road 6, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "owwo1",
+    "lat": 41.373,
+    "lon": -82.513,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Railroad, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "owxo1",
+    "lat": 41.378,
+    "lon": -82.508,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Old Woman Creek, Old Woman Creek Reserve, OH"
+  },
+  {
+    "id": "pact2",
+    "lat": 27.634,
+    "lon": -97.237,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8775792 - Packery Channel, TX"
+  },
+  {
+    "id": "paua2",
+    "lat": 57.124,
+    "lon": -170.271,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "ST PAUL MXAK, AK"
+  },
+  {
+    "id": "paxa2",
+    "lat": 58.159,
+    "lon": -134.178,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Arden, AK"
+  },
+  {
+    "id": "pbfw1",
+    "lat": 48.464,
+    "lon": -122.469,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Padilla Bay Farm, Padilla Bay Reserve, WA"
+  },
+  {
+    "id": "pbjw1",
+    "lat": 48.518,
+    "lon": -122.474,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Joe Leary Tidegate, Padilla Bay Reserve, WA"
+  },
+  {
+    "id": "pblw1",
+    "lat": 48.556,
+    "lon": -122.53,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Ploeg Channel, Padilla Bay Reserve, WA"
+  },
+  {
+    "id": "pbpa2",
+    "lat": 58.203,
+    "lon": -134.148,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Bishop, AK"
+  },
+  {
+    "id": "pcgt2",
+    "lat": 26.072,
+    "lon": -97.167,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8779748 - South Padre Island CGS, TX "
+  },
+  {
+    "id": "pclm4",
+    "lat": 47.276,
+    "lon": -88.528,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Portage Canal, MI"
+  },
+  {
+    "id": "pcnt2",
+    "lat": 28.446,
+    "lon": -96.396,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8773701 - Port O'Connor, Matagorda Bay, TX"
+  },
+  {
+    "id": "pcxa2",
+    "lat": 57.463,
+    "lon": -134.867,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Craven MXAK, AK"
+  },
+  {
+    "id": "pexa2",
+    "lat": 57.958,
+    "lon": -136.227,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Pelican MXAK, AK"
+  },
+  {
+    "id": "pgxa2",
+    "lat": 57.016,
+    "lon": -134.618,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Gardner"
+  },
+  {
+    "id": "pkbw3",
+    "lat": 46.672,
+    "lon": -92.136,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Pokegama Bay, Lake Superior Reserve, WI"
+  },
+  {
+    "id": "pkyf1",
+    "lat": 24.918,
+    "lon": -80.747,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Peterson Key, FL"
+  },
+  {
+    "id": "pmnt2",
+    "lat": 26.559,
+    "lon": -97.424,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8778490 - Port Mansfield, TX"
+  },
+  {
+    "id": "pngw3",
+    "lat": 46.792,
+    "lon": -91.386,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Port Wing, WI"
+  },
+  {
+    "id": "port2",
+    "lat": 29.867,
+    "lon": -93.931,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8770475 - Port Arthur, TX"
+  },
+  {
+    "id": "pphh1",
+    "lat": 21.409,
+    "lon": -157.823,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Papahana, He'eia Reserve, HI"
+  },
+  {
+    "id": "ppta1",
+    "lat": 30.279,
+    "lon": -87.556,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Perdido Pass, AL"
+  },
+  {
+    "id": "ppxa2",
+    "lat": 60.801,
+    "lon": -148.357,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Pigot"
+  },
+  {
+    "id": "prim4",
+    "lat": 45.357,
+    "lon": -83.492,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Presque Isle Light, MI"
+  },
+  {
+    "id": "prta2",
+    "lat": 58.411,
+    "lon": -134.955,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Point Retreat, AK"
+  },
+  {
+    "id": "pscm4",
+    "lat": 43.42,
+    "lon": -82.54,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Port Sanilac, MI"
+  },
+  {
+    "id": "ptla2",
+    "lat": 58.346,
+    "lon": -134.752,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Portland Island, AK"
+  },
+  {
+    "id": "ptrp4",
+    "lat": 18.367,
+    "lon": -67.251,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Puntas Rincon, PR"
+  },
+  {
+    "id": "pwaw3",
+    "lat": 43.388,
+    "lon": -87.867,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Port Washington, WI"
+  },
+  {
+    "id": "rixa2",
+    "lat": 58.177,
+    "lon": -135.052,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Rocky Island, AK"
+  },
+  {
+    "id": "rkqf1",
+    "lat": 26.027,
+    "lon": -81.734,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lower Henderson Creek, Rookery Bay Reserve, FL"
+  },
+  {
+    "id": "rkxf1",
+    "lat": 26.05,
+    "lon": -81.701,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Upper Henderson Creek, Rookery Bay Reserve, FL"
+  },
+  {
+    "id": "rlit2",
+    "lat": 26.262,
+    "lon": -97.285,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8779280 - Realitos Peninsula, TX"
+  },
+  {
+    "id": "rlot2",
+    "lat": 29.515,
+    "lon": -94.513,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8770971 - Rollover Pass, TX"
+  },
+  {
+    "id": "rprn6",
+    "lat": 43.263,
+    "lon": -77.598,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Rochester Coast Guard, NY"
+  },
+  {
+    "id": "rsjt2",
+    "lat": 26.801,
+    "lon": -97.471,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8777812 - Rincon del San Jose, TX"
+  },
+  {
+    "id": "rtat2",
+    "lat": 27.84,
+    "lon": -97.072,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8775237 - Port Aransas, TX"
+  },
+  {
+    "id": "ryec1",
+    "lat": 38.184,
+    "lon": -122.014,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Second Mallard, San Francisco Bay Reserve, CA"
+  },
+  {
+    "id": "sacv4",
+    "lat": 19.174,
+    "lon": -96.093,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Sacrifice Island, Mexico"
+  },
+  {
+    "id": "saqg1",
+    "lat": 31.418,
+    "lon": -81.296,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lower Duplin, Sapelo Island Reserve, GA"
+  },
+  {
+    "id": "saxg1",
+    "lat": 31.418,
+    "lon": -81.296,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Marsh Island, Sapelo Island Reserve, GA"
+  },
+  {
+    "id": "sbbn2",
+    "lat": 36.05,
+    "lon": -114.748,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Mead - South Boulder Basin"
+  },
+  {
+    "id": "sblm4",
+    "lat": 43.81,
+    "lon": -83.72,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Saginaw Bay Light #1, MI"
+  },
+  {
+    "id": "scld1",
+    "lat": 39.085,
+    "lon": -75.461,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Scotton Landing, Delaware Reserve, DE"
+  },
+  {
+    "id": "scqc1",
+    "lat": 38.001,
+    "lon": -122.46,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "China Camp, San Francisco Bay Reserve, CA"
+  },
+  {
+    "id": "scxa2",
+    "lat": 58.205,
+    "lon": -134.646,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Scull Island, AK"
+  },
+  {
+    "id": "sdia2",
+    "lat": 58.277,
+    "lon": -134.389,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "South Douglas, AK"
+  },
+  {
+    "id": "sdrt2",
+    "lat": 28.407,
+    "lon": -96.712,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8773037 - Seadrift, TX"
+  },
+  {
+    "id": "sefo3",
+    "lat": 46.204,
+    "lon": -123.759,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "SATURN Estuary Station #04 at Mott Basin"
+  },
+  {
+    "id": "seqa2",
+    "lat": 59.441,
+    "lon": -151.721,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Seldovia Deep, Katchemak Bay Reserve, AK"
+  },
+  {
+    "id": "seto3",
+    "lat": 46.2,
+    "lon": -123.941,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "SATURN Estuary Station #03"
+  },
+  {
+    "id": "sfxc1",
+    "lat": 38.2,
+    "lon": -122.026,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Rush Ranch, San Francisco Bay Reserve, CA"
+  },
+  {
+    "id": "sgnt2",
+    "lat": 28.771,
+    "lon": -95.617,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "8772985 - Sargent, TX"
+  },
+  {
+    "id": "sgxa2",
+    "lat": 56.599,
+    "lon": -169.542,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "ST GEORGE MXAK"
+  },
+  {
+    "id": "shpf1",
+    "lat": 30.058,
+    "lon": -84.291,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "SHP - Shell Point, FL"
+  },
+  {
+    "id": "shxa2",
+    "lat": 57.055,
+    "lon": -135.349,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Sitka Harbor, AK"
+  },
+  {
+    "id": "sipf1",
+    "lat": 27.862,
+    "lon": -80.445,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Sebastian Inlet State Park North Jetty, FL"
+  },
+  {
+    "id": "sisa2",
+    "lat": 58.177,
+    "lon": -135.259,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Sisters Island, AK"
+  },
+  {
+    "id": "sjom4",
+    "lat": 42.098,
+    "lon": -86.494,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "St. Joseph, MI"
+  },
+  {
+    "id": "skda2",
+    "lat": 59.449,
+    "lon": -135.331,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Skagway Ore Dock"
+  },
+  {
+    "id": "skxa2",
+    "lat": 59.448,
+    "lon": -135.326,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Skagway MXAK, AK"
+  },
+  {
+    "id": "slmn2",
+    "lat": 35.389,
+    "lon": -114.621,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Mohave - South"
+  },
+  {
+    "id": "sloo3",
+    "lat": 43.296,
+    "lon": -124.311,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Elliot Creek - South Slough Reserve, OR"
+  },
+  {
+    "id": "slvm5",
+    "lat": 47.278,
+    "lon": -91.27,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Silver Bay, MN"
+  },
+  {
+    "id": "slxa2",
+    "lat": 55.34,
+    "lon": -131.644,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Salmon Landing, AK"
+  },
+  {
+    "id": "snto3",
+    "lat": 43.279,
+    "lon": -124.318,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Tom's Creek, South Slough Reserve, OR"
+  },
+  {
+    "id": "soqo3",
+    "lat": 43.317,
+    "lon": -124.322,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Valino Island, South Slough Reserve, OR"
+  },
+  {
+    "id": "sptm4",
+    "lat": 44.713,
+    "lon": -83.273,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Sturgeon Point Light, MI"
+  },
+  {
+    "id": "spxa2",
+    "lat": 55.599,
+    "lon": -132.203,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Ship Island, AK"
+  },
+  {
+    "id": "sraw1",
+    "lat": 45.572,
+    "lon": -122.379,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "SATURN River Station #08, Camas, WA"
+  },
+  {
+    "id": "sref1",
+    "lat": 25.352,
+    "lon": -81.1,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Shark River, FL"
+  },
+  {
+    "id": "srfw1",
+    "lat": 46.185,
+    "lon": -123.188,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "SATURN River Station #05"
+  },
+  {
+    "id": "srlm4",
+    "lat": 45.773,
+    "lon": -84.137,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Spectacle Reef Light, MI"
+  },
+  {
+    "id": "srxa2",
+    "lat": 58.383,
+    "lon": -134.652,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Statter Harbor MXAK, AK"
+  },
+  {
+    "id": "ssbn7",
+    "lat": 33.838,
+    "lon": -78.484,
+    "type": "buoy",
+    "met": true,
+    "dart": false,
+    "name": "Sunset Beach Nearshore Waves (SUN2WAVE)"
+  },
+  {
+    "id": "stxa2",
+    "lat": 57.116,
+    "lon": -135.391,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Sitka AML, AK"
+  },
+  {
+    "id": "svnm4",
+    "lat": 42.401,
+    "lon": -86.288,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "South Haven Light, South Haven, MI"
+  },
+  {
+    "id": "svxa2",
+    "lat": 63.693,
+    "lon": -170.492,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Savoonga, AK"
+  },
+  {
+    "id": "swxa2",
+    "lat": 60.116,
+    "lon": -149.434,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Seward Harbor, AK"
+  },
+  {
+    "id": "sxhw3",
+    "lat": 46.563,
+    "lon": -90.437,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Saxon Harbor, WI"
+  },
+  {
+    "id": "sxxa2",
+    "lat": 55.315,
+    "lon": -131.596,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Saxman Landing, AK"
+  },
+  {
+    "id": "syww3",
+    "lat": 45.202,
+    "lon": -87.121,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Yacht Works Sister Bay, WI"
+  },
+  {
+    "id": "taqt2",
+    "lat": 27.815,
+    "lon": -97.389,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8775296 - USS Lexington, TX"
+  },
+  {
+    "id": "tawm4",
+    "lat": 44.254,
+    "lon": -83.449,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Tawas Point, MI"
+  },
+  {
+    "id": "tbim4",
+    "lat": 45.035,
+    "lon": -83.194,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Thunder Bay Island, MI"
+  },
+  {
+    "id": "tbyf1",
+    "lat": 25.155,
+    "lon": -80.722,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Terrapin Bay, FL"
+  },
+  {
+    "id": "tcsv2",
+    "lat": 37.415,
+    "lon": -76.714,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Taskinas Creek, Chesapeake Bay Reserve, VA"
+  },
+  {
+    "id": "tcvf1",
+    "lat": 25.213,
+    "lon": -80.533,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Trout Cove, FL"
+  },
+  {
+    "id": "tdpc1",
+    "lat": 41.055,
+    "lon": -124.147,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Trinidad Pier Trinidad, CA"
+  },
+  {
+    "id": "tfblk",
+    "lat": 65.698,
+    "lon": -24.778,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "10.0 nm WNW on Blakknes, Iceland"
+  },
+  {
+    "id": "tgxa2",
+    "lat": 59.055,
+    "lon": -160.334,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Togiak, Alaska"
+  },
+  {
+    "id": "thlo1",
+    "lat": 41.826,
+    "lon": -83.194,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Toledo Light No. 2 OH"
+  },
+  {
+    "id": "thrf1",
+    "lat": 25.203,
+    "lon": -80.372,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Thursday Point, FL"
+  },
+  {
+    "id": "tibc1",
+    "lat": 37.892,
+    "lon": -122.447,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Tiburon Pier, San Francisco Bay, CA"
+  },
+  {
+    "id": "tiqc1",
+    "lat": 32.568,
+    "lon": -117.131,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Oneonta Slough, Tijuana River Reserve, CA"
+  },
+  {
+    "id": "tixc1",
+    "lat": 32.575,
+    "lon": -117.127,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Tidal Linkage, Tijuana River Reserve, CA"
+  },
+  {
+    "id": "tkea2",
+    "lat": 57.779,
+    "lon": -135.219,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Tenakee Springs, AK"
+  },
+  {
+    "id": "tkpn6",
+    "lat": 42.014,
+    "lon": -73.939,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Turkey Point Hudson River NERRS, NY (NOS 8518962)"
+  },
+  {
+    "id": "tpef1",
+    "lat": 25.41,
+    "lon": -80.964,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Tarpon Bay East, FL"
+  },
+  {
+    "id": "tpxa2",
+    "lat": 54.802,
+    "lon": -130.934,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Tree Point, AK"
+  },
+  {
+    "id": "trbl1",
+    "lat": 29.187,
+    "lon": -90.608,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Terrebonne Bay, LA"
+  },
+  {
+    "id": "trrf1",
+    "lat": 25.217,
+    "lon": -80.65,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Taylor River, FL"
+  },
+  {
+    "id": "twco1",
+    "lat": 41.699,
+    "lon": -83.259,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Toledo Crib, OH"
+  },
+  {
+    "id": "uqxa2",
+    "lat": 71.315,
+    "lon": -156.722,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Utqiagvik, AK"
+  },
+  {
+    "id": "vbba3",
+    "lat": 36.132,
+    "lon": -114.412,
+    "type": "buoy",
+    "met": false,
+    "dart": false,
+    "name": "Lake Mead - Virgin Basin"
+  },
+  {
+    "id": "vcat2",
+    "lat": 28.64,
+    "lon": -96.609,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "8773259 - Port Lavaca, TX "
+  },
+  {
+    "id": "vdxa2",
+    "lat": 61.127,
+    "lon": -146.344,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Valdez, AK"
+  },
+  {
+    "id": "verv4",
+    "lat": 19.204,
+    "lon": -96.113,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Veracruz Harbor, MX"
+  },
+  {
+    "id": "vqsp4",
+    "lat": 18.153,
+    "lon": -65.444,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "9752619 - Isabel Segunda, Vieques Island, PR"
+  },
+  {
+    "id": "vrmo1",
+    "lat": 41.428,
+    "lon": -82.364,
+    "type": "other",
+    "met": true,
+    "dart": false,
+    "name": "Vermilion River at Lake Erie, OH"
+  },
+  {
+    "id": "waqm3",
+    "lat": 41.552,
+    "lon": -70.549,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Menauhant, Waquoit Bay Reserve, MA"
+  },
+  {
+    "id": "wats1",
+    "lat": 34.335,
+    "lon": -80.702,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Lake Wateree, SC"
+  },
+  {
+    "id": "waxm3",
+    "lat": 41.582,
+    "lon": -70.525,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Carriage House, Waquoit Bay Reserve, MA"
+  },
+  {
+    "id": "wbxa2",
+    "lat": 57.729,
+    "lon": -152.516,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Womens Bay Cargo Pier"
+  },
+  {
+    "id": "wcrp1",
+    "lat": 42.077,
+    "lon": -80.24,
+    "type": "other",
+    "met": false,
+    "dart": false,
+    "name": "Walnut Creek Marina, PA"
+  },
+  {
+    "id": "wcxa2",
+    "lat": 55.402,
+    "lon": -131.729,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Ward Cove, AK"
+  },
+  {
+    "id": "wdel1",
+    "lat": 28.662,
+    "lon": -89.551,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Shell West Delta 143"
+  },
+  {
+    "id": "webm1",
+    "lat": 43.32,
+    "lon": -70.563,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Webhannett River Inlet, Wells Reserve, ME"
+  },
+  {
+    "id": "weqm1",
+    "lat": 43.345,
+    "lon": -70.549,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Skinner Mill, Wells Reserve, ME"
+  },
+  {
+    "id": "wexm1",
+    "lat": 43.337,
+    "lon": -70.549,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Laudholm Farm, Wells Reserve, ME"
+  },
+  {
+    "id": "wfpm4",
+    "lat": 46.76,
+    "lon": -84.97,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Whitefish Point, MI"
+  },
+  {
+    "id": "wfxa2",
+    "lat": 57.726,
+    "lon": -152.519,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Womens Bay Fuel Pier"
+  },
+  {
+    "id": "wgxa2",
+    "lat": 56.467,
+    "lon": -132.382,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Wrangell Harbor"
+  },
+  {
+    "id": "whri2",
+    "lat": 42.361,
+    "lon": -87.813,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Waukegan Harbor, IL"
+  },
+  {
+    "id": "wiwf1",
+    "lat": 25.587,
+    "lon": -81.044,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Willy Willy, FL"
+  },
+  {
+    "id": "wixa2",
+    "lat": 60.777,
+    "lon": -148.682,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Whittier AMHS, AK"
+  },
+  {
+    "id": "wkqa1",
+    "lat": 30.417,
+    "lon": -87.823,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Fish River, Weeks Bay Reserve, AL"
+  },
+  {
+    "id": "wkxa1",
+    "lat": 30.421,
+    "lon": -87.828,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Safe Harbor Met Station, Weeks Bay Reserve, AL"
+  },
+  {
+    "id": "wplf1",
+    "lat": 25.71,
+    "lon": -81.249,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Watson Place, FL"
+  },
+  {
+    "id": "wqqm1",
+    "lat": 43.298,
+    "lon": -70.587,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Head of Tide, Wells Reserve, ME"
+  },
+  {
+    "id": "wrbf1",
+    "lat": 25.072,
+    "lon": -80.735,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Whipray Basin, FL"
+  },
+  {
+    "id": "wrxa2",
+    "lat": 70.636,
+    "lon": -160.034,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Wainwright, AK"
+  },
+  {
+    "id": "wslm4",
+    "lat": 45.842,
+    "lon": -85.135,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "White Shoal Light, MI"
+  },
+  {
+    "id": "wwef1",
+    "lat": 25.232,
+    "lon": -80.938,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Whitewater Bay-East, FL"
+  },
+  {
+    "id": "wybs1",
+    "lat": 33.309,
+    "lon": -79.289,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Winyah Bay Bottom, North Inlet-Winyah Bay Reserve, SC"
+  },
+  {
+    "id": "wyss1",
+    "lat": 33.309,
+    "lon": -79.289,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Winyah Bay Surface, North Inlet-Winyah Bay Reserve, SC"
+  },
+  {
+    "id": "yabp4",
+    "lat": 18.055,
+    "lon": -65.833,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "9754228 - Yabucoa Harbor, PR"
+  },
+  {
+    "id": "ygnn6",
+    "lat": 43.262,
+    "lon": -79.064,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Niagara Coast Guard Station, NY"
+  },
+  {
+    "id": "yrsv2",
+    "lat": 37.414,
+    "lon": -76.712,
+    "type": "fixed",
+    "met": true,
+    "dart": false,
+    "name": "Taskinas Creek, Chesapeake Bay Reserve, VA"
+  },
+  {
+    "id": "zbqn7",
+    "lat": 33.955,
+    "lon": -77.935,
+    "type": "fixed",
+    "met": false,
+    "dart": false,
+    "name": "Zeke's Basin, North Carolina"
+  }
+]
